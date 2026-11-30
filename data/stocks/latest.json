@@ -1,60 +1,60 @@
 {
-  "updated_at_utc": "2026-11-27T23:25:11.925641+00:00",
+  "updated_at_utc": "2026-11-30T23:33:12.732617+00:00",
   "stocks": [
     {
       "ticker": "FCEL",
-      "date": "2026-11-27",
-      "close": 8.0,
-      "volume": 3255714,
-      "rows": 8667,
+      "date": "2026-11-30",
+      "close": 8.36,
+      "volume": 5425556,
+      "rows": 8668,
       "first_date": "1992-06-25"
     },
     {
       "ticker": "APA",
-      "date": "2026-11-27",
-      "close": 46.1,
-      "volume": 1868246,
-      "rows": 11983,
+      "date": "2026-11-30",
+      "close": 46.77,
+      "volume": 4373829,
+      "rows": 11984,
       "first_date": "1979-05-15"
     },
     {
       "ticker": "NCNA",
-      "date": "2026-11-27",
-      "close": 0.8189,
-      "volume": 44484,
-      "rows": 2304,
+      "date": "2026-11-30",
+      "close": 0.95,
+      "volume": 48684,
+      "rows": 2305,
       "first_date": "2017-09-28"
     },
     {
       "ticker": "SPCX",
-      "date": "2026-11-27",
-      "close": 133.59,
-      "volume": 51364369,
-      "rows": 117,
+      "date": "2026-11-30",
+      "close": 137.92,
+      "volume": 93034395,
+      "rows": 118,
       "first_date": "2026-06-12"
     },
     {
       "ticker": "NVDA",
-      "date": "2026-11-27",
-      "close": 150.49,
-      "volume": 185759641,
-      "rows": 7006,
+      "date": "2026-11-30",
+      "close": 152.55,
+      "volume": 279804220,
+      "rows": 7007,
       "first_date": "1999-01-22"
     },
     {
       "ticker": "MCHP",
-      "date": "2026-11-27",
-      "close": 60.37,
-      "volume": 10292996,
-      "rows": 8482,
+      "date": "2026-11-30",
+      "close": 61.94,
+      "volume": 16162117,
+      "rows": 8483,
       "first_date": "1993-03-19"
     },
     {
       "ticker": "SPY",
-      "date": "2026-11-27",
-      "close": 728.32,
-      "volume": 40442229,
-      "rows": 8516,
+      "date": "2026-11-30",
+      "close": 732.92,
+      "volume": 58759452,
+      "rows": 8517,
       "first_date": "1993-01-29"
     }
   ]
