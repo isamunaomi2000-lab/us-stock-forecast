@@ -1,1 +1,7 @@
 ﻿ticker,forecast_date,target_date,base_price,predicted_price,actual_price,absolute_error_pct,predicted_direction,actual_direction,direction_correct
+FCEL,2026-11-20,2026-11-30,6.69,6.1241,8.36,26.745,down,up,False
+APA,2026-11-20,2026-11-30,45.03,45.2772,46.77,3.192,up,up,True
+NCNA,2026-11-20,2026-11-30,0.75,0.7091,0.95,25.358,down,up,False
+SPCX,2026-11-20,2026-11-30,127.79,126.7564,137.92,8.094,down,up,False
+NVDA,2026-11-20,2026-11-30,125.53,119.4517,152.55,21.697,down,up,False
+MCHP,2026-11-20,2026-11-30,55.44,54.032,61.94,12.767,down,up,False
