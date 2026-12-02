@@ -1,36 +1,36 @@
 {
-  "updated_at_utc": "2026-11-30T23:49:11.689114+00:00",
+  "updated_at_utc": "2026-12-02T00:27:20.710101+00:00",
   "horizon_trading_days": 5,
-  "total_evaluated": 6,
+  "total_evaluated": 12,
   "by_ticker": {
     "APA": {
-      "evaluated_predictions": 1,
-      "mean_absolute_error_pct": 3.192,
+      "evaluated_predictions": 2,
+      "mean_absolute_error_pct": 5.159,
       "direction_accuracy_pct": 100.0
     },
     "FCEL": {
-      "evaluated_predictions": 1,
-      "mean_absolute_error_pct": 26.745,
+      "evaluated_predictions": 2,
+      "mean_absolute_error_pct": 28.337,
       "direction_accuracy_pct": 0.0
     },
     "MCHP": {
-      "evaluated_predictions": 1,
-      "mean_absolute_error_pct": 12.767,
+      "evaluated_predictions": 2,
+      "mean_absolute_error_pct": 9.555,
       "direction_accuracy_pct": 0.0
     },
     "NCNA": {
-      "evaluated_predictions": 1,
-      "mean_absolute_error_pct": 25.358,
+      "evaluated_predictions": 2,
+      "mean_absolute_error_pct": 28.439,
       "direction_accuracy_pct": 0.0
     },
     "NVDA": {
-      "evaluated_predictions": 1,
-      "mean_absolute_error_pct": 21.697,
-      "direction_accuracy_pct": 0.0
+      "evaluated_predictions": 2,
+      "mean_absolute_error_pct": 12.329,
+      "direction_accuracy_pct": 50.0
     },
     "SPCX": {
-      "evaluated_predictions": 1,
-      "mean_absolute_error_pct": 8.094,
+      "evaluated_predictions": 2,
+      "mean_absolute_error_pct": 5.795,
       "direction_accuracy_pct": 0.0
     }
   },
@@ -103,6 +103,78 @@
       "predicted_price": 54.032,
       "actual_price": 61.94,
       "absolute_error_pct": 12.767,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "FCEL",
+      "forecast_date": "2026-11-23",
+      "target_date": "2026-12-01",
+      "base_price": 7.78,
+      "predicted_price": 7.2629,
+      "actual_price": 10.365,
+      "absolute_error_pct": 29.929,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "APA",
+      "forecast_date": "2026-11-23",
+      "target_date": "2026-12-01",
+      "base_price": 44.06,
+      "predicted_price": 44.2077,
+      "actual_price": 47.6,
+      "absolute_error_pct": 7.127,
+      "predicted_direction": "up",
+      "actual_direction": "up",
+      "direction_correct": true
+    },
+    {
+      "ticker": "NCNA",
+      "forecast_date": "2026-11-23",
+      "target_date": "2026-12-01",
+      "base_price": 0.75,
+      "predicted_price": 0.6985,
+      "actual_price": 1.02,
+      "absolute_error_pct": 31.52,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "SPCX",
+      "forecast_date": "2026-11-23",
+      "target_date": "2026-12-01",
+      "base_price": 133.35,
+      "predicted_price": 132.6924,
+      "actual_price": 137.5,
+      "absolute_error_pct": 3.496,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "NVDA",
+      "forecast_date": "2026-11-23",
+      "target_date": "2026-12-01",
+      "base_price": 165.05,
+      "predicted_price": 161.3098,
+      "actual_price": 156.67,
+      "absolute_error_pct": 2.962,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "MCHP",
+      "forecast_date": "2026-11-23",
+      "target_date": "2026-12-01",
+      "base_price": 61.22,
+      "predicted_price": 60.3336,
+      "actual_price": 64.42,
+      "absolute_error_pct": 6.343,
       "predicted_direction": "down",
       "actual_direction": "up",
       "direction_correct": false
