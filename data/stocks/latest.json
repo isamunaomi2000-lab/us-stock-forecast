@@ -1,60 +1,60 @@
 {
-  "updated_at_utc": "2026-12-02T00:11:08.344984+00:00",
+  "updated_at_utc": "2026-12-03T00:29:22.560992+00:00",
   "stocks": [
     {
       "ticker": "FCEL",
-      "date": "2026-12-01",
-      "close": 10.365,
-      "volume": 12747177,
-      "rows": 8669,
+      "date": "2026-12-02",
+      "close": 11.0,
+      "volume": 11751653,
+      "rows": 8670,
       "first_date": "1992-06-25"
     },
     {
       "ticker": "APA",
-      "date": "2026-12-01",
-      "close": 47.6,
-      "volume": 5366946,
-      "rows": 11985,
+      "date": "2026-12-02",
+      "close": 48.02,
+      "volume": 4875523,
+      "rows": 11986,
       "first_date": "1979-05-15"
     },
     {
       "ticker": "NCNA",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "close": 1.02,
-      "volume": 45192,
-      "rows": 2306,
+      "volume": 24225,
+      "rows": 2307,
       "first_date": "2017-09-28"
     },
     {
       "ticker": "SPCX",
-      "date": "2026-12-01",
-      "close": 137.5,
-      "volume": 85777534,
-      "rows": 119,
+      "date": "2026-12-02",
+      "close": 139.87,
+      "volume": 56907149,
+      "rows": 120,
       "first_date": "2026-06-12"
     },
     {
       "ticker": "NVDA",
-      "date": "2026-12-01",
-      "close": 156.67,
-      "volume": 232233063,
-      "rows": 7008,
+      "date": "2026-12-02",
+      "close": 151.72,
+      "volume": 201561150,
+      "rows": 7009,
       "first_date": "1999-01-22"
     },
     {
       "ticker": "MCHP",
-      "date": "2026-12-01",
-      "close": 64.42,
-      "volume": 14673374,
-      "rows": 8484,
+      "date": "2026-12-02",
+      "close": 61.83,
+      "volume": 12362586,
+      "rows": 8485,
       "first_date": "1993-03-19"
     },
     {
       "ticker": "SPY",
-      "date": "2026-12-01",
-      "close": 739.05,
-      "volume": 40643462,
-      "rows": 8518,
+      "date": "2026-12-02",
+      "close": 738.86,
+      "volume": 33774231,
+      "rows": 8519,
       "first_date": "1993-01-29"
     }
   ]
