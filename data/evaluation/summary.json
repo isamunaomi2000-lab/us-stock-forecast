@@ -1,36 +1,36 @@
 {
-  "updated_at_utc": "2026-12-02T00:27:20.710101+00:00",
+  "updated_at_utc": "2026-12-03T00:45:15.137478+00:00",
   "horizon_trading_days": 5,
-  "total_evaluated": 12,
+  "total_evaluated": 18,
   "by_ticker": {
     "APA": {
-      "evaluated_predictions": 2,
-      "mean_absolute_error_pct": 5.159,
+      "evaluated_predictions": 3,
+      "mean_absolute_error_pct": 5.481,
       "direction_accuracy_pct": 100.0
     },
     "FCEL": {
-      "evaluated_predictions": 2,
-      "mean_absolute_error_pct": 28.337,
+      "evaluated_predictions": 3,
+      "mean_absolute_error_pct": 32.253,
       "direction_accuracy_pct": 0.0
     },
     "MCHP": {
-      "evaluated_predictions": 2,
-      "mean_absolute_error_pct": 9.555,
+      "evaluated_predictions": 3,
+      "mean_absolute_error_pct": 9.962,
       "direction_accuracy_pct": 0.0
     },
     "NCNA": {
-      "evaluated_predictions": 2,
-      "mean_absolute_error_pct": 28.439,
+      "evaluated_predictions": 3,
+      "mean_absolute_error_pct": 28.822,
       "direction_accuracy_pct": 0.0
     },
     "NVDA": {
-      "evaluated_predictions": 2,
-      "mean_absolute_error_pct": 12.329,
-      "direction_accuracy_pct": 50.0
+      "evaluated_predictions": 3,
+      "mean_absolute_error_pct": 8.397,
+      "direction_accuracy_pct": 66.7
     },
     "SPCX": {
-      "evaluated_predictions": 2,
-      "mean_absolute_error_pct": 5.795,
+      "evaluated_predictions": 3,
+      "mean_absolute_error_pct": 7.544,
       "direction_accuracy_pct": 0.0
     }
   },
@@ -113,8 +113,8 @@
       "target_date": "2026-12-01",
       "base_price": 7.78,
       "predicted_price": 7.2629,
-      "actual_price": 10.365,
-      "absolute_error_pct": 29.929,
+      "actual_price": 10.37,
+      "absolute_error_pct": 29.962,
       "predicted_direction": "down",
       "actual_direction": "up",
       "direction_correct": false
@@ -175,6 +175,78 @@
       "predicted_price": 60.3336,
       "actual_price": 64.42,
       "absolute_error_pct": 6.343,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "FCEL",
+      "forecast_date": "2026-11-24",
+      "target_date": "2026-12-02",
+      "base_price": 7.1,
+      "predicted_price": 6.5944,
+      "actual_price": 11.0,
+      "absolute_error_pct": 40.051,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "APA",
+      "forecast_date": "2026-11-24",
+      "target_date": "2026-12-02",
+      "base_price": 44.91,
+      "predicted_price": 45.0788,
+      "actual_price": 48.02,
+      "absolute_error_pct": 6.125,
+      "predicted_direction": "up",
+      "actual_direction": "up",
+      "direction_correct": true
+    },
+    {
+      "ticker": "NCNA",
+      "forecast_date": "2026-11-24",
+      "target_date": "2026-12-02",
+      "base_price": 0.7589,
+      "predicted_price": 0.7182,
+      "actual_price": 1.02,
+      "absolute_error_pct": 29.588,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "SPCX",
+      "forecast_date": "2026-11-24",
+      "target_date": "2026-12-02",
+      "base_price": 125.81,
+      "predicted_price": 124.4245,
+      "actual_price": 139.87,
+      "absolute_error_pct": 11.043,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "NVDA",
+      "forecast_date": "2026-11-24",
+      "target_date": "2026-12-02",
+      "base_price": 155.38,
+      "predicted_price": 150.9113,
+      "actual_price": 151.72,
+      "absolute_error_pct": 0.533,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "MCHP",
+      "forecast_date": "2026-11-24",
+      "target_date": "2026-12-02",
+      "base_price": 56.36,
+      "predicted_price": 55.1676,
+      "actual_price": 61.83,
+      "absolute_error_pct": 10.775,
       "predicted_direction": "down",
       "actual_direction": "up",
       "direction_correct": false
