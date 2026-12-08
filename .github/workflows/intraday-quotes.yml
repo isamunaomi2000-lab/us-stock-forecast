@@ -1,6 +1,10 @@
 name: Intraday quote collection
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/collect_intraday.py'
+      - '.github/workflows/intraday-quotes.yml'
   schedule:
     - cron: '55 14,15 * * 1-5'
 permissions:
@@ -18,7 +22,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install yfinance exchange-calendars pandas
+      - run: python -m py_compile scripts/collect_intraday.py
       - run: python scripts/collect_intraday.py
+        if: github.event_name != 'pull_request'
       - name: Publish snapshot
         if: github.ref == 'refs/heads/main'
         run: |
@@ -30,6 +36,7 @@ jobs:
           git pull --rebase
           git push
       - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request'
         with:
           name: intraday-snapshot
           path: data/intraday/latest.json
