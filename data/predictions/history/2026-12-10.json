@@ -1,0 +1,66 @@
+{
+  "generated_at_utc": "2026-12-10T23:57:54.413135+00:00",
+  "horizon_trading_days": 5,
+  "forecasts": [
+    {
+      "ticker": "FCEL",
+      "as_of_date": "2026-12-10",
+      "close": 8.48,
+      "forecast_5d": 8.0643,
+      "range_low_5d": 6.0814,
+      "range_high_5d": 10.6939,
+      "probability_up_5d": 0.3848,
+      "method": "60d_log_return_baseline"
+    },
+    {
+      "ticker": "APA",
+      "as_of_date": "2026-12-10",
+      "close": 43.58,
+      "forecast_5d": 43.499,
+      "range_low_5d": 39.6646,
+      "range_high_5d": 47.704,
+      "probability_up_5d": 0.4868,
+      "method": "60d_log_return_baseline"
+    },
+    {
+      "ticker": "NCNA",
+      "as_of_date": "2026-12-10",
+      "close": 0.9912,
+      "forecast_5d": 0.969,
+      "range_low_5d": 0.7805,
+      "range_high_5d": 1.2032,
+      "probability_up_5d": 0.4318,
+      "method": "60d_log_return_baseline"
+    },
+    {
+      "ticker": "SPCX",
+      "as_of_date": "2026-12-10",
+      "close": 139.22,
+      "forecast_5d": 138.29,
+      "range_low_5d": 120.0477,
+      "range_high_5d": 159.3044,
+      "probability_up_5d": 0.4689,
+      "method": "60d_log_return_baseline"
+    },
+    {
+      "ticker": "NVDA",
+      "as_of_date": "2026-12-10",
+      "close": 125.57,
+      "forecast_5d": 120.1342,
+      "range_low_5d": 100.0128,
+      "range_high_5d": 144.3038,
+      "probability_up_5d": 0.3456,
+      "method": "60d_log_return_baseline"
+    },
+    {
+      "ticker": "MCHP",
+      "as_of_date": "2026-12-10",
+      "close": 57.2,
+      "forecast_5d": 56.3117,
+      "range_low_5d": 48.1247,
+      "range_high_5d": 65.8914,
+      "probability_up_5d": 0.4349,
+      "method": "60d_log_return_baseline"
+    }
+  ]
+}
