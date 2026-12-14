@@ -1,37 +1,37 @@
 {
-  "updated_at_utc": "2026-12-11T23:54:29.127306+00:00",
+  "updated_at_utc": "2026-12-14T23:59:04.019529+00:00",
   "horizon_trading_days": 5,
-  "total_evaluated": 60,
+  "total_evaluated": 66,
   "by_ticker": {
     "APA": {
-      "evaluated_predictions": 10,
-      "mean_absolute_error_pct": 5.813,
-      "direction_accuracy_pct": 30.0
+      "evaluated_predictions": 11,
+      "mean_absolute_error_pct": 6.375,
+      "direction_accuracy_pct": 36.4
     },
     "FCEL": {
-      "evaluated_predictions": 10,
-      "mean_absolute_error_pct": 25.646,
-      "direction_accuracy_pct": 40.0
+      "evaluated_predictions": 11,
+      "mean_absolute_error_pct": 24.852,
+      "direction_accuracy_pct": 45.5
     },
     "MCHP": {
-      "evaluated_predictions": 10,
-      "mean_absolute_error_pct": 7.974,
-      "direction_accuracy_pct": 50.0
+      "evaluated_predictions": 11,
+      "mean_absolute_error_pct": 7.718,
+      "direction_accuracy_pct": 54.5
     },
     "NCNA": {
-      "evaluated_predictions": 10,
-      "mean_absolute_error_pct": 24.601,
-      "direction_accuracy_pct": 20.0
+      "evaluated_predictions": 11,
+      "mean_absolute_error_pct": 30.85,
+      "direction_accuracy_pct": 27.3
     },
     "NVDA": {
-      "evaluated_predictions": 10,
-      "mean_absolute_error_pct": 9.495,
-      "direction_accuracy_pct": 80.0
+      "evaluated_predictions": 11,
+      "mean_absolute_error_pct": 8.765,
+      "direction_accuracy_pct": 81.8
     },
     "SPCX": {
-      "evaluated_predictions": 10,
-      "mean_absolute_error_pct": 5.148,
-      "direction_accuracy_pct": 40.0
+      "evaluated_predictions": 11,
+      "mean_absolute_error_pct": 5.948,
+      "direction_accuracy_pct": 36.4
     }
   },
   "results": [
@@ -751,6 +751,78 @@
       "predicted_price": 61.8399,
       "actual_price": 59.5,
       "absolute_error_pct": 3.933,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "FCEL",
+      "forecast_date": "2026-12-07",
+      "target_date": "2026-12-14",
+      "base_price": 9.145,
+      "predicted_price": 8.7335,
+      "actual_price": 7.47,
+      "absolute_error_pct": 16.914,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "APA",
+      "forecast_date": "2026-12-07",
+      "target_date": "2026-12-14",
+      "base_price": 44.37,
+      "predicted_price": 44.3588,
+      "actual_price": 39.61,
+      "absolute_error_pct": 11.989,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "NCNA",
+      "forecast_date": "2026-12-07",
+      "target_date": "2026-12-14",
+      "base_price": 1.2615,
+      "predicted_price": 1.2567,
+      "actual_price": 0.65,
+      "absolute_error_pct": 93.338,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "SPCX",
+      "forecast_date": "2026-12-07",
+      "target_date": "2026-12-14",
+      "base_price": 128.2,
+      "predicted_price": 126.4485,
+      "actual_price": 146.95,
+      "absolute_error_pct": 13.951,
+      "predicted_direction": "down",
+      "actual_direction": "up",
+      "direction_correct": false
+    },
+    {
+      "ticker": "NVDA",
+      "forecast_date": "2026-12-07",
+      "target_date": "2026-12-14",
+      "base_price": 130.87,
+      "predicted_price": 125.4243,
+      "actual_price": 123.62,
+      "absolute_error_pct": 1.46,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "MCHP",
+      "forecast_date": "2026-12-07",
+      "target_date": "2026-12-14",
+      "base_price": 60.56,
+      "predicted_price": 59.5844,
+      "actual_price": 56.66,
+      "absolute_error_pct": 5.161,
       "predicted_direction": "down",
       "actual_direction": "down",
       "direction_correct": true
