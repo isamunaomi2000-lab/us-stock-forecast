@@ -1,37 +1,37 @@
 {
-  "updated_at_utc": "2026-12-16T10:01:55.957087+00:00",
+  "updated_at_utc": "2026-12-17T02:56:30.610472+00:00",
   "horizon_trading_days": 5,
-  "total_evaluated": 72,
+  "total_evaluated": 78,
   "by_ticker": {
     "APA": {
-      "evaluated_predictions": 12,
-      "mean_absolute_error_pct": NaN,
-      "direction_accuracy_pct": 33.3
+      "evaluated_predictions": 13,
+      "mean_absolute_error_pct": 8.08,
+      "direction_accuracy_pct": 46.2
     },
     "FCEL": {
-      "evaluated_predictions": 12,
-      "mean_absolute_error_pct": NaN,
-      "direction_accuracy_pct": 41.7
+      "evaluated_predictions": 13,
+      "mean_absolute_error_pct": 22.465,
+      "direction_accuracy_pct": 53.8
     },
     "MCHP": {
-      "evaluated_predictions": 12,
-      "mean_absolute_error_pct": NaN,
-      "direction_accuracy_pct": 50.0
+      "evaluated_predictions": 13,
+      "mean_absolute_error_pct": 6.764,
+      "direction_accuracy_pct": 61.5
     },
     "NCNA": {
-      "evaluated_predictions": 12,
-      "mean_absolute_error_pct": NaN,
-      "direction_accuracy_pct": 33.3
+      "evaluated_predictions": 13,
+      "mean_absolute_error_pct": 47.674,
+      "direction_accuracy_pct": 30.8
     },
     "NVDA": {
-      "evaluated_predictions": 12,
-      "mean_absolute_error_pct": NaN,
-      "direction_accuracy_pct": 75.0
+      "evaluated_predictions": 13,
+      "mean_absolute_error_pct": 8.051,
+      "direction_accuracy_pct": 84.6
     },
     "SPCX": {
-      "evaluated_predictions": 12,
-      "mean_absolute_error_pct": NaN,
-      "direction_accuracy_pct": 33.3
+      "evaluated_predictions": 13,
+      "mean_absolute_error_pct": 6.32,
+      "direction_accuracy_pct": 30.8
     }
   },
   "results": [
@@ -833,11 +833,11 @@
       "target_date": "2026-12-15",
       "base_price": 8.86,
       "predicted_price": 8.4666,
-      "actual_price": NaN,
-      "absolute_error_pct": NaN,
+      "actual_price": 7.53,
+      "absolute_error_pct": 12.438,
       "predicted_direction": "down",
-      "actual_direction": "flat",
-      "direction_correct": false
+      "actual_direction": "down",
+      "direction_correct": true
     },
     {
       "ticker": "APA",
@@ -845,11 +845,11 @@
       "target_date": "2026-12-15",
       "base_price": 44.69,
       "predicted_price": 44.6806,
-      "actual_price": NaN,
-      "absolute_error_pct": NaN,
+      "actual_price": 38.05,
+      "absolute_error_pct": 17.426,
       "predicted_direction": "down",
-      "actual_direction": "flat",
-      "direction_correct": false
+      "actual_direction": "down",
+      "direction_correct": true
     },
     {
       "ticker": "NCNA",
@@ -857,11 +857,11 @@
       "target_date": "2026-12-15",
       "base_price": 1.32,
       "predicted_price": 1.32,
-      "actual_price": NaN,
-      "absolute_error_pct": NaN,
+      "actual_price": 0.54,
+      "absolute_error_pct": 144.444,
       "predicted_direction": "flat",
-      "actual_direction": "flat",
-      "direction_correct": true
+      "actual_direction": "down",
+      "direction_correct": false
     },
     {
       "ticker": "SPCX",
@@ -869,10 +869,10 @@
       "target_date": "2026-12-15",
       "base_price": 135.125,
       "predicted_price": 134.0927,
-      "actual_price": NaN,
-      "absolute_error_pct": NaN,
+      "actual_price": 149.25,
+      "absolute_error_pct": 10.156,
       "predicted_direction": "down",
-      "actual_direction": "flat",
+      "actual_direction": "up",
       "direction_correct": false
     },
     {
@@ -881,11 +881,11 @@
       "target_date": "2026-12-15",
       "base_price": 129.86,
       "predicted_price": 124.7305,
-      "actual_price": NaN,
-      "absolute_error_pct": NaN,
+      "actual_price": 119.22,
+      "absolute_error_pct": 4.622,
       "predicted_direction": "down",
-      "actual_direction": "flat",
-      "direction_correct": false
+      "actual_direction": "down",
+      "direction_correct": true
     },
     {
       "ticker": "MCHP",
@@ -893,11 +893,83 @@
       "target_date": "2026-12-15",
       "base_price": 58.6,
       "predicted_price": 57.6773,
-      "actual_price": NaN,
-      "absolute_error_pct": NaN,
+      "actual_price": 56.76,
+      "absolute_error_pct": 1.616,
       "predicted_direction": "down",
-      "actual_direction": "flat",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "FCEL",
+      "forecast_date": "2026-12-09",
+      "target_date": "2026-12-16",
+      "base_price": 8.91,
+      "predicted_price": 8.5198,
+      "actual_price": 8.02,
+      "absolute_error_pct": 6.232,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "APA",
+      "forecast_date": "2026-12-09",
+      "target_date": "2026-12-16",
+      "base_price": 44.89,
+      "predicted_price": 44.705,
+      "actual_price": 38.05,
+      "absolute_error_pct": 17.49,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "NCNA",
+      "forecast_date": "2026-12-09",
+      "target_date": "2026-12-16",
+      "base_price": 1.215,
+      "predicted_price": 1.2082,
+      "actual_price": 0.512,
+      "absolute_error_pct": 135.977,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "SPCX",
+      "forecast_date": "2026-12-09",
+      "target_date": "2026-12-16",
+      "base_price": 137.98,
+      "predicted_price": 137.5305,
+      "actual_price": 147.21,
+      "absolute_error_pct": 6.575,
+      "predicted_direction": "down",
+      "actual_direction": "up",
       "direction_correct": false
+    },
+    {
+      "ticker": "NVDA",
+      "forecast_date": "2026-12-09",
+      "target_date": "2026-12-16",
+      "base_price": 132.82,
+      "predicted_price": 127.7525,
+      "actual_price": 123.28,
+      "absolute_error_pct": 3.628,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
+    },
+    {
+      "ticker": "MCHP",
+      "forecast_date": "2026-12-09",
+      "target_date": "2026-12-16",
+      "base_price": 60.91,
+      "predicted_price": 60.1437,
+      "actual_price": 59.3,
+      "absolute_error_pct": 1.423,
+      "predicted_direction": "down",
+      "actual_direction": "down",
+      "direction_correct": true
     }
   ]
 }
