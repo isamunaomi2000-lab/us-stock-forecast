@@ -21,6 +21,8 @@ for ticker in tickers:
         rows = list(csv.DictReader(f))
 
     prices = [float(row["close"]) for row in rows]
+    if any(not math.isfinite(price) for price in prices[-61:]):
+        raise SystemExit(f"Non-finite closing price in forecast input: {ticker}")
 
     if len(prices) < 61 or any(p <= 0 for p in prices):
         print(f"Insufficient data: {ticker}")
@@ -83,7 +85,7 @@ output = {
 }
 
 (OUTPUT / "latest.json").write_text(
-    json.dumps(output, ensure_ascii=False, indent=2),
+    json.dumps(output, ensure_ascii=False, indent=2, allow_nan=False),
     encoding="utf-8"
 )
 
