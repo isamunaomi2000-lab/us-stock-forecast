@@ -1,60 +1,60 @@
 {
-  "updated_at_utc": "2026-12-17T02:43:15.930450+00:00",
+  "updated_at_utc": "2026-12-18T01:41:05.599171+00:00",
   "stocks": [
     {
       "ticker": "FCEL",
-      "date": "2026-12-16",
-      "close": 8.02,
-      "volume": 5808600,
-      "rows": 8680,
+      "date": "2026-12-17",
+      "close": NaN,
+      "volume": 16413746,
+      "rows": 8681,
       "first_date": "1992-06-25"
     },
     {
       "ticker": "APA",
-      "date": "2026-12-16",
-      "close": 38.05,
-      "volume": 8195800,
-      "rows": 11996,
+      "date": "2026-12-17",
+      "close": NaN,
+      "volume": 6244785,
+      "rows": 11997,
       "first_date": "1979-05-15"
     },
     {
       "ticker": "NCNA",
-      "date": "2026-12-16",
-      "close": 0.512,
-      "volume": 78000,
-      "rows": 2317,
+      "date": "2026-12-17",
+      "close": NaN,
+      "volume": 82971,
+      "rows": 2318,
       "first_date": "2017-09-28"
     },
     {
       "ticker": "SPCX",
-      "date": "2026-12-16",
-      "close": 147.21,
-      "volume": 117650700,
-      "rows": 130,
+      "date": "2026-12-17",
+      "close": NaN,
+      "volume": 113316502,
+      "rows": 131,
       "first_date": "2026-06-12"
     },
     {
       "ticker": "NVDA",
-      "date": "2026-12-16",
-      "close": 123.28,
-      "volume": 309337100,
-      "rows": 7019,
+      "date": "2026-12-17",
+      "close": NaN,
+      "volume": 382040245,
+      "rows": 7020,
       "first_date": "1999-01-22"
     },
     {
       "ticker": "MCHP",
-      "date": "2026-12-16",
-      "close": 59.3,
-      "volume": 15098800,
-      "rows": 8495,
+      "date": "2026-12-17",
+      "close": NaN,
+      "volume": 17760309,
+      "rows": 8496,
       "first_date": "1993-03-19"
     },
     {
       "ticker": "SPY",
-      "date": "2026-12-16",
-      "close": 696.15,
-      "volume": 64714200,
-      "rows": 8529,
+      "date": "2026-12-17",
+      "close": NaN,
+      "volume": 74581650,
+      "rows": 8530,
       "first_date": "1993-01-29"
     }
   ]
