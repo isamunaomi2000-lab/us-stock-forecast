@@ -2,7 +2,7 @@ import csv
 import io
 import json
 import math
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yfinance as yf
@@ -24,6 +24,15 @@ OUTPUT.mkdir(parents=True, exist_ok=True)
 summary = []
 pending_files = {}
 
+
+def valid_prices(row):
+    return all(
+        row[field] is not None
+        and math.isfinite(float(row[field]))
+        and float(row[field]) > 0
+        for field in ("Open", "High", "Low", "Close")
+    )
+
 for ticker in TICKERS:
     print(f"Fetching all available history: {ticker}...")
 
@@ -39,12 +48,26 @@ for ticker in TICKERS:
             print(f"No data: {ticker}")
             continue
 
+        latest_index = history.index[-1]
         latest = history.iloc[-1]
-        if not all(
-            math.isfinite(float(latest[field])) and float(latest[field]) > 0
-            for field in ("Open", "High", "Low", "Close")
-        ):
-            raise SystemExit(f"Invalid OHLC prices for {ticker} on {history.index[-1].date()}")
+        if not valid_prices(latest):
+            trading_date = latest_index.date()
+            try:
+                retry = stock.history(
+                    start=trading_date.isoformat(),
+                    end=(trading_date + timedelta(days=1)).isoformat(),
+                    interval="1d",
+                    auto_adjust=True,
+                )
+            except Exception as error:
+                raise SystemExit(f"Cannot retry {ticker} prices on {trading_date}: {error}") from error
+
+            if retry.empty or len(retry) != 1 or retry.index[0].date() != trading_date:
+                raise SystemExit(f"Expected one replacement bar for {ticker} on {trading_date}")
+            latest = retry.iloc[0]
+            if not valid_prices(latest):
+                raise SystemExit(f"Invalid OHLC prices after retry for {ticker} on {trading_date}")
+            print(f"Recovered {ticker} prices for {trading_date} with a date-specific request")
 
         output_file = OUTPUT / f"{ticker}.csv"
         with io.StringIO(newline="") as f:
@@ -55,6 +78,8 @@ for ticker in TICKERS:
             ])
 
             for date, row in history.iterrows():
+                if date == latest_index:
+                    row = latest
                 writer.writerow([
                     date.strftime("%Y-%m-%d"),
                     round(float(row["Open"]), 4),
@@ -76,7 +101,7 @@ for ticker in TICKERS:
         })
 
         print(
-            f"Saved {ticker}: {len(history)} rows "
+            f"Validated {ticker}: {len(history)} rows "
             f"from {history.index[0].date()}"
         )
 
