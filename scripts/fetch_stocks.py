@@ -1,5 +1,7 @@
 import csv
+import io
 import json
+import math
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -20,6 +22,7 @@ OUTPUT = Path("data/stocks")
 OUTPUT.mkdir(parents=True, exist_ok=True)
 
 summary = []
+pending_files = {}
 
 for ticker in TICKERS:
     print(f"Fetching all available history: {ticker}...")
@@ -36,11 +39,15 @@ for ticker in TICKERS:
             print(f"No data: {ticker}")
             continue
 
-        output_file = OUTPUT / f"{ticker}.csv"
+        latest = history.iloc[-1]
+        if not all(
+            math.isfinite(float(latest[field])) and float(latest[field]) > 0
+            for field in ("Open", "High", "Low", "Close")
+        ):
+            raise SystemExit(f"Invalid OHLC prices for {ticker} on {history.index[-1].date()}")
 
-        with output_file.open(
-            "w", encoding="utf-8-sig", newline=""
-        ) as f:
+        output_file = OUTPUT / f"{ticker}.csv"
+        with io.StringIO(newline="") as f:
             writer = csv.writer(f)
             writer.writerow([
                 "date", "open", "high", "low",
@@ -57,7 +64,7 @@ for ticker in TICKERS:
                     int(row["Volume"]),
                 ])
 
-        latest = history.iloc[-1]
+            pending_files[output_file] = f.getvalue()
 
         summary.append({
             "ticker": ticker,
@@ -83,9 +90,9 @@ result = {
     "stocks": summary,
 }
 
-(OUTPUT / "latest.json").write_text(
-    json.dumps(result, ensure_ascii=False, indent=2),
-    encoding="utf-8"
-)
-
-print(json.dumps(result, ensure_ascii=False, indent=2))
+serialized = json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False)
+for path, content in pending_files.items():
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
+        f.write(content)
+(OUTPUT / "latest.json").write_text(serialized, encoding="utf-8")
+print(serialized)
