@@ -22,7 +22,20 @@ jobs:
           python-version: '3.11'
 
       - name: Generate stock forecasts
-        run: python scripts/predict_stocks.py
+        run: |
+          for attempt in $(seq 0 10); do
+            echo "Prediction attempt $attempt at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            if python scripts/predict_stocks.py; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 10 ]; then
+              echo "Prediction inputs remain incomplete after 10 retries"
+              exit 1
+            fi
+            sleep 300
+            git fetch origin "$GITHUB_REF_NAME"
+            git merge --ff-only FETCH_HEAD
+          done
 
       - name: Save prediction history
         run: python scripts/save_prediction_history.py
