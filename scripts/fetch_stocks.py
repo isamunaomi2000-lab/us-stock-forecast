@@ -1,91 +1,134 @@
 import csv
+import io
 import json
+import math
+import os
+import tempfile
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
 import yfinance as yf
 
-# SPY is used as a broad US market trend indicator.
-TICKERS = [
-    "FCEL",
-    "APA",
-    "NCNA",
-    "SPCX",
-    "NVDA",
-    "MCHP",
-    "SPY",
-]
-
+TICKERS = ["FCEL", "APA", "NCNA", "SPCX", "NVDA", "MCHP", "SPY"]
 OUTPUT = Path("data/stocks")
 OUTPUT.mkdir(parents=True, exist_ok=True)
+MAX_RETRIES = 10
+RETRY_SECONDS = 300
 
-summary = []
 
-for ticker in TICKERS:
-    print(f"Fetching all available history: {ticker}...")
-
+def atomic_write(path, content):
+    with tempfile.NamedTemporaryFile(
+        mode="w", encoding="utf-8-sig", newline="",
+        dir=path.parent, delete=False
+    ) as temporary:
+        temporary_path = Path(temporary.name)
+        try:
+            temporary.write(content)
+            temporary.flush()
+            os.fsync(temporary.fileno())
+        except BaseException:
+            temporary_path.unlink(missing_ok=True)
+            raise
     try:
-        stock = yf.Ticker(ticker)
-        history = stock.history(
-            period="max",
-            interval="1d",
-            auto_adjust=True
+        temporary_path.replace(path)
+    finally:
+        temporary_path.unlink(missing_ok=True)
+
+
+def collect(ticker):
+    history = yf.Ticker(ticker).history(
+        period="max", interval="1d", auto_adjust=True
+    )
+    if history.empty:
+        raise ValueError("No price history returned")
+    if not history.index.is_monotonic_increasing or history.index.has_duplicates:
+        raise ValueError("Price history dates are unordered or duplicated")
+    buffer = io.StringIO(newline="")
+    writer = csv.writer(buffer)
+    writer.writerow(["date", "open", "high", "low", "close", "volume"])
+    for date, row in history.iterrows():
+        prices = [float(row[field]) for field in ("Open", "High", "Low", "Close")]
+        volume = float(row["Volume"])
+        if any(not math.isfinite(price) or price <= 0 for price in prices):
+            raise ValueError(f"Invalid OHLC at {date.date()}")
+        if not math.isfinite(volume) or volume < 0 or not volume.is_integer():
+            raise ValueError(f"Invalid volume at {date.date()}")
+        opening, high, low, close = prices
+        if low > min(opening, close) or high < max(opening, close):
+            raise ValueError(f"Inconsistent OHLC at {date.date()}")
+        writer.writerow([date.strftime("%Y-%m-%d"), *[round(p, 4) for p in prices], int(volume)])
+    content = buffer.getvalue()
+    reread = list(csv.DictReader(io.StringIO(content)))
+    if len(reread) != len(history):
+        raise ValueError("CSV readback row count differs")
+    if any(
+        not math.isfinite(float(row[field])) or float(row[field]) <= 0
+        for row in reread for field in ("open", "high", "low", "close")
+    ):
+        raise ValueError("CSV readback contains invalid rounded prices")
+    atomic_write(OUTPUT / f"{ticker}.csv", content)
+    saved = list(csv.DictReader(io.StringIO(
+        (OUTPUT / f"{ticker}.csv").read_text(encoding="utf-8-sig")
+    )))
+    if saved != reread:
+        raise ValueError("Saved CSV differs on readback")
+    latest = saved[-1]
+    return {
+        "ticker": ticker, "date": latest["date"],
+        "close": float(latest["close"]), "volume": int(latest["volume"]),
+        "rows": len(saved), "first_date": saved[0]["date"],
+    }
+
+
+def main():
+    pending = list(TICKERS)
+    stocks = {}
+    attempts = []
+    stop_reason = None
+    for round_number in range(MAX_RETRIES + 1):
+        started = time.monotonic()
+        for ticker in list(pending):
+            attempt = {
+                "ticker": ticker, "retry": round_number,
+                "started_at_utc": datetime.now(timezone.utc).isoformat(),
+            }
+            try:
+                stocks[ticker] = collect(ticker)
+                pending.remove(ticker)
+                attempt["status"] = "ok"
+            except Exception as error:
+                attempt["status"] = "error"
+                attempt["error"] = str(error)
+                status = getattr(getattr(error, "response", None), "status_code", None)
+                if status in (401, 403, 429) or any(
+                    text in str(error).lower()
+                    for text in ("too many requests", "rate limit", "unauthorized", "forbidden")
+                ):
+                    stop_reason = "Source authorization or rate limit requires stopping"
+            attempt["completed_at_utc"] = datetime.now(timezone.utc).isoformat()
+            attempts.append(attempt)
+            print(json.dumps(attempt, ensure_ascii=False, allow_nan=False), flush=True)
+            if stop_reason:
+                break
+        result = {
+            "updated_at_utc": datetime.now(timezone.utc).isoformat(),
+            "stocks": [stocks[ticker] for ticker in TICKERS if ticker in stocks],
+            "status": "ok" if not pending else "incomplete",
+            "pending_tickers": pending,
+            "attempts": attempts,
+            "stop_reason": stop_reason,
+        }
+        atomic_write(
+            OUTPUT / "latest.json",
+            json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
         )
+        if not pending or stop_reason or round_number == MAX_RETRIES:
+            break
+        time.sleep(max(0, RETRY_SECONDS - (time.monotonic() - started)))
+    if pending:
+        raise SystemExit("Stock collection incomplete: " + ", ".join(pending))
 
-        if history.empty:
-            print(f"No data: {ticker}")
-            continue
 
-        output_file = OUTPUT / f"{ticker}.csv"
-
-        with output_file.open(
-            "w", encoding="utf-8-sig", newline=""
-        ) as f:
-            writer = csv.writer(f)
-            writer.writerow([
-                "date", "open", "high", "low",
-                "close", "volume"
-            ])
-
-            for date, row in history.iterrows():
-                writer.writerow([
-                    date.strftime("%Y-%m-%d"),
-                    round(float(row["Open"]), 4),
-                    round(float(row["High"]), 4),
-                    round(float(row["Low"]), 4),
-                    round(float(row["Close"]), 4),
-                    int(row["Volume"]),
-                ])
-
-        latest = history.iloc[-1]
-
-        summary.append({
-            "ticker": ticker,
-            "date": history.index[-1].strftime("%Y-%m-%d"),
-            "close": round(float(latest["Close"]), 4),
-            "volume": int(latest["Volume"]),
-            "rows": len(history),
-            "first_date": history.index[0].strftime("%Y-%m-%d"),
-        })
-
-        print(
-            f"Saved {ticker}: {len(history)} rows "
-            f"from {history.index[0].date()}"
-        )
-
-    except Exception as error:
-        print(f"Error {ticker}: {error}")
-
-result = {
-    "updated_at_utc": datetime.now(
-        timezone.utc
-    ).isoformat(),
-    "stocks": summary,
-}
-
-(OUTPUT / "latest.json").write_text(
-    json.dumps(result, ensure_ascii=False, indent=2),
-    encoding="utf-8"
-)
-
-print(json.dumps(result, ensure_ascii=False, indent=2))
+if __name__ == "__main__":
+    main()
