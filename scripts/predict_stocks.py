@@ -22,7 +22,7 @@ for ticker in tickers:
 
     prices = [float(row["close"]) for row in rows]
 
-    if len(prices) < 61 or any(p <= 0 for p in prices):
+    if len(prices) < 61 or any(not math.isfinite(p) or p <= 0 for p in prices):
         print(f"Insufficient data: {ticker}")
         continue
 
@@ -74,6 +74,9 @@ for ticker in tickers:
         "method": "60d_log_return_baseline",
     })
 
+if len(results) != len(tickers):
+    raise SystemExit("Forecast inputs incomplete; existing output preserved")
+
 output = {
     "generated_at_utc": datetime.now(
         timezone.utc
@@ -83,8 +86,8 @@ output = {
 }
 
 (OUTPUT / "latest.json").write_text(
-    json.dumps(output, ensure_ascii=False, indent=2),
+    json.dumps(output, ensure_ascii=False, indent=2, allow_nan=False),
     encoding="utf-8"
 )
 
-print(json.dumps(output, ensure_ascii=False, indent=2))
+print(json.dumps(output, ensure_ascii=False, indent=2, allow_nan=False))
