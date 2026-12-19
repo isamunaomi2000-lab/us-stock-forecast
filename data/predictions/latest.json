@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-18T01:52:31.664793+00:00",
+  "generated_at_utc": "2026-12-19T01:49:00.122054+00:00",
   "horizon_trading_days": 5,
   "forecasts": [
     {
       "ticker": "FCEL",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "close": NaN,
       "forecast_5d": NaN,
       "range_low_5d": NaN,
@@ -14,7 +14,7 @@
     },
     {
       "ticker": "APA",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "close": NaN,
       "forecast_5d": NaN,
       "range_low_5d": NaN,
@@ -24,7 +24,7 @@
     },
     {
       "ticker": "NCNA",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "close": NaN,
       "forecast_5d": NaN,
       "range_low_5d": NaN,
@@ -34,7 +34,7 @@
     },
     {
       "ticker": "SPCX",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "close": NaN,
       "forecast_5d": NaN,
       "range_low_5d": NaN,
@@ -44,7 +44,7 @@
     },
     {
       "ticker": "NVDA",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "close": NaN,
       "forecast_5d": NaN,
       "range_low_5d": NaN,
@@ -54,7 +54,7 @@
     },
     {
       "ticker": "MCHP",
-      "as_of_date": "2026-12-17",
+      "as_of_date": "2026-12-18",
       "close": NaN,
       "forecast_5d": NaN,
       "range_low_5d": NaN,
