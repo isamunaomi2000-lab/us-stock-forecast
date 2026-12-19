@@ -1,0 +1,14 @@
+{
+  "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "source_name": "U.S. Department of the Treasury daily par yield curve",
+  "retrieved_at_utc": "2026-12-19T12:33:28.086265+00:00",
+  "observation_date": "2026-12-18",
+  "unit": "percent",
+  "rates": {
+    "BC_2YEAR": 4.81,
+    "BC_10YEAR": 4.98,
+    "BC_30YEAR": 5.37
+  },
+  "retrieval_mode": "manual_verified_official_xml",
+  "freshness_note": "Dated official observation. Compare observation_date with the required market date; retrieval time is not market time."
+}
