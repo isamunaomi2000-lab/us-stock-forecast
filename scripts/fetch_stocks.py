@@ -86,9 +86,11 @@ def main():
     stocks = {}
     attempts = []
     stop_reason = None
+    retry_due = {}
     for round_number in range(MAX_RETRIES + 1):
-        started = time.monotonic()
         for ticker in list(pending):
+            if ticker in retry_due:
+                time.sleep(max(0, retry_due[ticker] - time.monotonic()))
             attempt = {
                 "ticker": ticker, "retry": round_number,
                 "started_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -100,6 +102,7 @@ def main():
             except Exception as error:
                 attempt["status"] = "error"
                 attempt["error"] = str(error)
+                retry_due[ticker] = time.monotonic() + RETRY_SECONDS
                 status = getattr(getattr(error, "response", None), "status_code", None)
                 if status in (401, 403, 429) or any(
                     text in str(error).lower()
@@ -125,7 +128,6 @@ def main():
         )
         if not pending or stop_reason or round_number == MAX_RETRIES:
             break
-        time.sleep(max(0, RETRY_SECONDS - (time.monotonic() - started)))
     if pending:
         raise SystemExit("Stock collection incomplete: " + ", ".join(pending))
 
