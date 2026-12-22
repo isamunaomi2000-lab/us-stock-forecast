@@ -2,6 +2,11 @@ name: Daily US Stock Data
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/stocks-daily.yml'
+      - 'scripts/predict_stocks.py'
+      - 'scripts/fetch_stocks.py'
   schedule:
     - cron: '30 22 * * 1-5'
 
@@ -36,13 +41,18 @@ jobs:
             exit 1
           fi
 
+      - name: Generate forecasts
+        if: ${{ !cancelled() }}
+        run: python scripts/predict_stocks.py
+
       - name: Commit stock data
         if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/stocks/ data/market/
+          git add data/stocks/ data/market/ data/predictions/
           if ! git diff --cached --quiet; then
             git commit -m "Update daily US stock prices"
+            git pull --rebase
             git push
           fi
