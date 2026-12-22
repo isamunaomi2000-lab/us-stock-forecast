@@ -1,66 +1,81 @@
 {
-  "generated_at_utc": "2026-12-19T01:49:00.122054+00:00",
+  "generated_at_utc": "2026-12-22T21:21:08.214285+00:00",
   "horizon_trading_days": 5,
   "forecasts": [
     {
       "ticker": "FCEL",
-      "as_of_date": "2026-12-18",
-      "close": NaN,
-      "forecast_5d": NaN,
-      "range_low_5d": NaN,
-      "range_high_5d": NaN,
-      "probability_up_5d": 0.5,
-      "method": "60d_log_return_baseline"
-    },
-    {
-      "ticker": "APA",
-      "as_of_date": "2026-12-18",
-      "close": NaN,
-      "forecast_5d": NaN,
-      "range_low_5d": NaN,
-      "range_high_5d": NaN,
-      "probability_up_5d": 0.5,
+      "as_of_date": "2026-12-22",
+      "close": 6.235,
+      "forecast_5d": 5.7599,
+      "range_low_5d": 4.3458,
+      "range_high_5d": 7.6342,
+      "probability_up_5d": 0.3217,
       "method": "60d_log_return_baseline"
     },
     {
       "ticker": "NCNA",
-      "as_of_date": "2026-12-18",
-      "close": NaN,
-      "forecast_5d": NaN,
-      "range_low_5d": NaN,
-      "range_high_5d": NaN,
-      "probability_up_5d": 0.5,
+      "as_of_date": "2026-12-22",
+      "close": 0.48,
+      "forecast_5d": 0.442,
+      "range_low_5d": 0.3259,
+      "range_high_5d": 0.5995,
+      "probability_up_5d": 0.3282,
       "method": "60d_log_return_baseline"
     },
     {
       "ticker": "SPCX",
-      "as_of_date": "2026-12-18",
-      "close": NaN,
-      "forecast_5d": NaN,
-      "range_low_5d": NaN,
-      "range_high_5d": NaN,
-      "probability_up_5d": 0.5,
+      "as_of_date": "2026-12-22",
+      "close": 150.09,
+      "forecast_5d": 150.4816,
+      "range_low_5d": 130.5866,
+      "range_high_5d": 173.4075,
+      "probability_up_5d": 0.5121,
       "method": "60d_log_return_baseline"
     },
     {
       "ticker": "NVDA",
-      "as_of_date": "2026-12-18",
-      "close": NaN,
-      "forecast_5d": NaN,
-      "range_low_5d": NaN,
-      "range_high_5d": NaN,
-      "probability_up_5d": 0.5,
+      "as_of_date": "2026-12-22",
+      "close": 135.0566,
+      "forecast_5d": 129.2664,
+      "range_low_5d": 106.5294,
+      "range_high_5d": 156.8564,
+      "probability_up_5d": 0.3547,
       "method": "60d_log_return_baseline"
     },
     {
-      "ticker": "MCHP",
-      "as_of_date": "2026-12-18",
-      "close": NaN,
-      "forecast_5d": NaN,
-      "range_low_5d": NaN,
-      "range_high_5d": NaN,
-      "probability_up_5d": 0.5,
+      "ticker": "AMD",
+      "as_of_date": "2026-12-22",
+      "close": 470.3999,
+      "forecast_5d": 460.4565,
+      "range_low_5d": 366.8702,
+      "range_high_5d": 577.916,
+      "probability_up_5d": 0.4385,
+      "method": "60d_log_return_baseline"
+    },
+    {
+      "ticker": "PLTR",
+      "as_of_date": "2026-12-22",
+      "close": 204.68,
+      "forecast_5d": 206.1826,
+      "range_low_5d": 180.7975,
+      "range_high_5d": 235.132,
+      "probability_up_5d": 0.5365,
+      "method": "60d_log_return_baseline"
+    },
+    {
+      "ticker": "MRVL",
+      "as_of_date": "2026-12-22",
+      "close": 161.53,
+      "forecast_5d": 155.661,
+      "range_low_5d": 122.9023,
+      "range_high_5d": 197.1513,
+      "probability_up_5d": 0.3983,
       "method": "60d_log_return_baseline"
     }
-  ]
+  ],
+  "missing_tickers": [
+    "APA",
+    "MCHP"
+  ],
+  "status": "incomplete"
 }

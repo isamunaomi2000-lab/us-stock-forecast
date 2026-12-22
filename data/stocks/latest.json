@@ -1,37 +1,61 @@
 ﻿{
-  "updated_at_utc": "2026-12-22T04:18:04.825925+00:00",
+  "updated_at_utc": "2026-12-22T21:21:07.937513+00:00",
   "stocks": [
     {
       "ticker": "FCEL",
-      "date": "2026-12-21",
-      "close": 6.84,
-      "volume": 8075100,
-      "rows": 8683,
+      "date": "2026-12-22",
+      "close": 6.235,
+      "volume": 5740876,
+      "rows": 8684,
       "first_date": "1992-06-25"
     },
     {
       "ticker": "NCNA",
-      "date": "2026-12-21",
-      "close": 0.473,
-      "volume": 81500,
-      "rows": 2320,
+      "date": "2026-12-22",
+      "close": 0.48,
+      "volume": 85020,
+      "rows": 2321,
       "first_date": "2017-09-28"
     },
     {
       "ticker": "SPCX",
-      "date": "2026-12-21",
-      "close": 151.77,
-      "volume": 96906700,
-      "rows": 133,
+      "date": "2026-12-22",
+      "close": 150.09,
+      "volume": 63461060,
+      "rows": 134,
       "first_date": "2026-06-12"
     },
     {
       "ticker": "NVDA",
-      "date": "2026-12-21",
-      "close": 141.44,
-      "volume": 235451500,
-      "rows": 7022,
+      "date": "2026-12-22",
+      "close": 135.0566,
+      "volume": 158001979,
+      "rows": 7023,
       "first_date": "1999-01-22"
+    },
+    {
+      "ticker": "AMD",
+      "date": "2026-12-22",
+      "close": 470.3999,
+      "volume": 17759138,
+      "rows": 11788,
+      "first_date": "1980-03-17"
+    },
+    {
+      "ticker": "PLTR",
+      "date": "2026-12-22",
+      "close": 204.68,
+      "volume": 12009610,
+      "rows": 1565,
+      "first_date": "2020-09-30"
+    },
+    {
+      "ticker": "MRVL",
+      "date": "2026-12-22",
+      "close": 161.53,
+      "volume": 23364898,
+      "rows": 6659,
+      "first_date": "2000-06-30"
     }
   ],
   "status": "incomplete",
@@ -44,294 +68,379 @@
     {
       "ticker": "FCEL",
       "retry": 0,
-      "started_at_utc": "2026-12-22T03:27:59.959640+00:00",
+      "started_at_utc": "2026-12-22T20:31:01.803311+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-22T03:28:00.625321+00:00"
+      "completed_at_utc": "2026-12-22T20:31:02.759170+00:00"
     },
     {
       "ticker": "APA",
       "retry": 0,
-      "started_at_utc": "2026-12-22T03:28:00.625376+00:00",
+      "started_at_utc": "2026-12-22T20:31:02.759250+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1984-02-21",
-      "completed_at_utc": "2026-12-22T03:28:00.978225+00:00"
+      "error": "Inconsistent OHLC at 1984-01-16",
+      "completed_at_utc": "2026-12-22T20:31:03.212868+00:00"
     },
     {
       "ticker": "NCNA",
       "retry": 0,
-      "started_at_utc": "2026-12-22T03:28:00.978271+00:00",
+      "started_at_utc": "2026-12-22T20:31:03.212926+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-22T03:28:01.145593+00:00"
+      "completed_at_utc": "2026-12-22T20:31:03.469421+00:00"
     },
     {
       "ticker": "SPCX",
       "retry": 0,
-      "started_at_utc": "2026-12-22T03:28:01.145639+00:00",
+      "started_at_utc": "2026-12-22T20:31:03.469472+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-22T03:28:01.225825+00:00"
+      "completed_at_utc": "2026-12-22T20:31:03.564010+00:00"
     },
     {
       "ticker": "NVDA",
       "retry": 0,
-      "started_at_utc": "2026-12-22T03:28:01.225857+00:00",
+      "started_at_utc": "2026-12-22T20:31:03.564054+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-22T03:28:01.675319+00:00"
+      "completed_at_utc": "2026-12-22T20:31:04.245264+00:00"
     },
     {
       "ticker": "MCHP",
       "retry": 0,
-      "started_at_utc": "2026-12-22T03:28:01.675368+00:00",
+      "started_at_utc": "2026-12-22T20:31:04.245332+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1993-04-02",
-      "completed_at_utc": "2026-12-22T03:28:01.948055+00:00"
+      "completed_at_utc": "2026-12-22T20:31:04.532427+00:00"
     },
     {
       "ticker": "SPY",
       "retry": 0,
-      "started_at_utc": "2026-12-22T03:28:01.948093+00:00",
+      "started_at_utc": "2026-12-22T20:31:04.532481+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-12",
-      "completed_at_utc": "2026-12-22T03:28:02.209088+00:00"
+      "error": "Inconsistent OHLC at 1993-03-02",
+      "completed_at_utc": "2026-12-22T20:31:04.839530+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 0,
+      "started_at_utc": "2026-12-22T20:31:04.839586+00:00",
+      "status": "ok",
+      "completed_at_utc": "2026-12-22T20:31:05.763473+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 0,
+      "started_at_utc": "2026-12-22T20:31:05.763535+00:00",
+      "status": "ok",
+      "completed_at_utc": "2026-12-22T20:31:05.975716+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 0,
+      "started_at_utc": "2026-12-22T20:31:05.975764+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2007-08-03",
+      "completed_at_utc": "2026-12-22T20:31:06.333103+00:00"
     },
     {
       "ticker": "APA",
       "retry": 1,
-      "started_at_utc": "2026-12-22T03:33:00.978182+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-01-16",
-      "completed_at_utc": "2026-12-22T03:33:01.310728+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 1,
-      "started_at_utc": "2026-12-22T03:33:01.948153+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-27",
-      "completed_at_utc": "2026-12-22T03:33:02.188951+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 1,
-      "started_at_utc": "2026-12-22T03:33:02.209151+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-02",
-      "completed_at_utc": "2026-12-22T03:33:02.398985+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 2,
-      "started_at_utc": "2026-12-22T03:38:01.310828+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-04-16",
-      "completed_at_utc": "2026-12-22T03:38:01.629799+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 2,
-      "started_at_utc": "2026-12-22T03:38:02.189032+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-06-30",
-      "completed_at_utc": "2026-12-22T03:38:02.379354+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 2,
-      "started_at_utc": "2026-12-22T03:38:02.399033+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-03-04",
-      "completed_at_utc": "2026-12-22T03:38:02.616743+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 3,
-      "started_at_utc": "2026-12-22T03:43:01.629811+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-02-28",
-      "completed_at_utc": "2026-12-22T03:43:01.968526+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 3,
-      "started_at_utc": "2026-12-22T03:43:02.379430+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-06",
-      "completed_at_utc": "2026-12-22T03:43:02.567379+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 3,
-      "started_at_utc": "2026-12-22T03:43:02.616962+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-03-04",
-      "completed_at_utc": "2026-12-22T03:43:02.805138+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 4,
-      "started_at_utc": "2026-12-22T03:48:01.968475+00:00",
+      "started_at_utc": "2026-12-22T20:36:03.212946+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1984-01-19",
-      "completed_at_utc": "2026-12-22T03:48:02.324347+00:00"
+      "completed_at_utc": "2026-12-22T20:36:03.619503+00:00"
     },
     {
       "ticker": "MCHP",
-      "retry": 4,
-      "started_at_utc": "2026-12-22T03:48:02.567435+00:00",
+      "retry": 1,
+      "started_at_utc": "2026-12-22T20:36:04.532521+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1993-04-02",
-      "completed_at_utc": "2026-12-22T03:48:02.763451+00:00"
+      "completed_at_utc": "2026-12-22T20:36:04.771707+00:00"
     },
     {
       "ticker": "SPY",
-      "retry": 4,
-      "started_at_utc": "2026-12-22T03:48:02.805188+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-03-04",
-      "completed_at_utc": "2026-12-22T03:48:03.007075+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 5,
-      "started_at_utc": "2026-12-22T03:53:02.324449+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-02-15",
-      "completed_at_utc": "2026-12-22T03:53:02.664040+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 5,
-      "started_at_utc": "2026-12-22T03:53:02.763386+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-06",
-      "completed_at_utc": "2026-12-22T03:53:02.956479+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 5,
-      "started_at_utc": "2026-12-22T03:53:03.007137+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-01",
-      "completed_at_utc": "2026-12-22T03:53:03.209738+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 6,
-      "started_at_utc": "2026-12-22T03:58:02.663958+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-03-22",
-      "completed_at_utc": "2026-12-22T03:58:02.994311+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 6,
-      "started_at_utc": "2026-12-22T03:58:02.994434+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-06-30",
-      "completed_at_utc": "2026-12-22T03:58:03.188490+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 6,
-      "started_at_utc": "2026-12-22T03:58:03.209796+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-19",
-      "completed_at_utc": "2026-12-22T03:58:03.396040+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 7,
-      "started_at_utc": "2026-12-22T04:03:02.994267+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-03-28",
-      "completed_at_utc": "2026-12-22T04:03:03.320024+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 7,
-      "started_at_utc": "2026-12-22T04:03:03.320144+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-06",
-      "completed_at_utc": "2026-12-22T04:03:03.524510+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 7,
-      "started_at_utc": "2026-12-22T04:03:03.524619+00:00",
+      "retry": 1,
+      "started_at_utc": "2026-12-22T20:36:04.839598+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1993-02-12",
-      "completed_at_utc": "2026-12-22T04:03:03.704011+00:00"
+      "completed_at_utc": "2026-12-22T20:36:05.088370+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 1,
+      "started_at_utc": "2026-12-22T20:36:06.333131+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2010-09-02",
+      "completed_at_utc": "2026-12-22T20:36:06.652428+00:00"
     },
     {
       "ticker": "APA",
-      "retry": 8,
-      "started_at_utc": "2026-12-22T04:08:03.319994+00:00",
+      "retry": 2,
+      "started_at_utc": "2026-12-22T20:41:03.619585+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1981-12-17",
+      "completed_at_utc": "2026-12-22T20:41:04.025443+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 2,
+      "started_at_utc": "2026-12-22T20:41:04.771817+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-12",
+      "completed_at_utc": "2026-12-22T20:41:05.071016+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 2,
+      "started_at_utc": "2026-12-22T20:41:05.088430+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-03-15",
+      "completed_at_utc": "2026-12-22T20:41:05.344219+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 2,
+      "started_at_utc": "2026-12-22T20:41:06.652502+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2003-09-25",
+      "completed_at_utc": "2026-12-22T20:41:06.910306+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 3,
+      "started_at_utc": "2026-12-22T20:46:04.025536+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-01-26",
+      "completed_at_utc": "2026-12-22T20:46:04.513054+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 3,
+      "started_at_utc": "2026-12-22T20:46:05.071129+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-02",
+      "completed_at_utc": "2026-12-22T20:46:05.290375+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 3,
+      "started_at_utc": "2026-12-22T20:46:05.344285+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-01",
+      "completed_at_utc": "2026-12-22T20:46:05.583097+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 3,
+      "started_at_utc": "2026-12-22T20:46:06.910405+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2002-08-20",
+      "completed_at_utc": "2026-12-22T20:46:07.142883+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 4,
+      "started_at_utc": "2026-12-22T20:51:04.513120+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1984-01-04",
-      "completed_at_utc": "2026-12-22T04:08:03.731258+00:00"
+      "completed_at_utc": "2026-12-22T20:51:04.929312+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 4,
+      "started_at_utc": "2026-12-22T20:51:05.290478+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-27",
+      "completed_at_utc": "2026-12-22T20:51:05.531756+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 4,
+      "started_at_utc": "2026-12-22T20:51:05.583171+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-12",
+      "completed_at_utc": "2026-12-22T20:51:05.848399+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 4,
+      "started_at_utc": "2026-12-22T20:51:07.142944+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2003-09-25",
+      "completed_at_utc": "2026-12-22T20:51:07.388404+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 5,
+      "started_at_utc": "2026-12-22T20:56:04.929401+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-02-28",
+      "completed_at_utc": "2026-12-22T20:56:05.326007+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 5,
+      "started_at_utc": "2026-12-22T20:56:05.531843+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-05-04",
+      "completed_at_utc": "2026-12-22T20:56:05.778460+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 5,
+      "started_at_utc": "2026-12-22T20:56:05.848458+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-03-08",
+      "completed_at_utc": "2026-12-22T20:56:06.077181+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 5,
+      "started_at_utc": "2026-12-22T20:56:07.388505+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2009-12-09",
+      "completed_at_utc": "2026-12-22T20:56:07.678557+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 6,
+      "started_at_utc": "2026-12-22T21:01:05.326104+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-02-15",
+      "completed_at_utc": "2026-12-22T21:01:05.734112+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 6,
+      "started_at_utc": "2026-12-22T21:01:05.778519+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-06",
+      "completed_at_utc": "2026-12-22T21:01:06.031084+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 6,
+      "started_at_utc": "2026-12-22T21:01:06.077253+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-19",
+      "completed_at_utc": "2026-12-22T21:01:06.318340+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 6,
+      "started_at_utc": "2026-12-22T21:01:07.678642+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2002-05-09",
+      "completed_at_utc": "2026-12-22T21:01:07.879117+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 7,
+      "started_at_utc": "2026-12-22T21:06:05.734231+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-01-04",
+      "completed_at_utc": "2026-12-22T21:06:06.143287+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 7,
+      "started_at_utc": "2026-12-22T21:06:06.143413+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-12",
+      "completed_at_utc": "2026-12-22T21:06:06.406340+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 7,
+      "started_at_utc": "2026-12-22T21:06:06.406466+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-01",
+      "completed_at_utc": "2026-12-22T21:06:06.651746+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 7,
+      "started_at_utc": "2026-12-22T21:06:07.879206+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2007-10-17",
+      "completed_at_utc": "2026-12-22T21:06:08.192208+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 8,
+      "started_at_utc": "2026-12-22T21:11:06.143379+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-08-21",
+      "completed_at_utc": "2026-12-22T21:11:06.538388+00:00"
     },
     {
       "ticker": "MCHP",
       "retry": 8,
-      "started_at_utc": "2026-12-22T04:08:03.731379+00:00",
+      "started_at_utc": "2026-12-22T21:11:06.538533+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1993-04-07",
-      "completed_at_utc": "2026-12-22T04:08:03.915020+00:00"
+      "completed_at_utc": "2026-12-22T21:11:06.795386+00:00"
     },
     {
       "ticker": "SPY",
       "retry": 8,
-      "started_at_utc": "2026-12-22T04:08:03.915123+00:00",
+      "started_at_utc": "2026-12-22T21:11:06.795511+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1993-02-01",
-      "completed_at_utc": "2026-12-22T04:08:04.142955+00:00"
+      "completed_at_utc": "2026-12-22T21:11:07.026504+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 8,
+      "started_at_utc": "2026-12-22T21:11:08.192275+00:00",
+      "status": "ok",
+      "completed_at_utc": "2026-12-22T21:11:08.751412+00:00"
     },
     {
       "ticker": "APA",
       "retry": 9,
-      "started_at_utc": "2026-12-22T04:13:03.731108+00:00",
+      "started_at_utc": "2026-12-22T21:16:06.538426+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1984-01-16",
-      "completed_at_utc": "2026-12-22T04:13:04.090333+00:00"
+      "error": "Inconsistent OHLC at 1984-02-21",
+      "completed_at_utc": "2026-12-22T21:16:06.984111+00:00"
     },
     {
       "ticker": "MCHP",
       "retry": 9,
-      "started_at_utc": "2026-12-22T04:13:04.090457+00:00",
+      "started_at_utc": "2026-12-22T21:16:06.984238+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-27",
-      "completed_at_utc": "2026-12-22T04:13:04.279343+00:00"
+      "error": "Inconsistent OHLC at 1993-04-02",
+      "completed_at_utc": "2026-12-22T21:16:07.215081+00:00"
     },
     {
       "ticker": "SPY",
       "retry": 9,
-      "started_at_utc": "2026-12-22T04:13:04.279465+00:00",
+      "started_at_utc": "2026-12-22T21:16:07.215202+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-01",
-      "completed_at_utc": "2026-12-22T04:13:04.484834+00:00"
+      "error": "Inconsistent OHLC at 1993-03-30",
+      "completed_at_utc": "2026-12-22T21:16:07.437770+00:00"
     },
     {
       "ticker": "APA",
       "retry": 10,
-      "started_at_utc": "2026-12-22T04:18:04.090193+00:00",
+      "started_at_utc": "2026-12-22T21:21:06.984174+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1984-01-19",
-      "completed_at_utc": "2026-12-22T04:18:04.446575+00:00"
+      "error": "Inconsistent OHLC at 1983-12-30",
+      "completed_at_utc": "2026-12-22T21:21:07.428286+00:00"
     },
     {
       "ticker": "MCHP",
       "retry": 10,
-      "started_at_utc": "2026-12-22T04:18:04.446688+00:00",
+      "started_at_utc": "2026-12-22T21:21:07.428417+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-27",
-      "completed_at_utc": "2026-12-22T04:18:04.628946+00:00"
+      "error": "Inconsistent OHLC at 1993-04-07",
+      "completed_at_utc": "2026-12-22T21:21:07.689891+00:00"
     },
     {
       "ticker": "SPY",
       "retry": 10,
-      "started_at_utc": "2026-12-22T04:18:04.629064+00:00",
+      "started_at_utc": "2026-12-22T21:21:07.690007+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1993-03-04",
-      "completed_at_utc": "2026-12-22T04:18:04.825886+00:00"
+      "completed_at_utc": "2026-12-22T21:21:07.937455+00:00"
     }
   ],
   "stop_reason": null
