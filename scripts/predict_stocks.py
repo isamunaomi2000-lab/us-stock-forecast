@@ -8,7 +8,7 @@ INPUT = Path("data/stocks")
 OUTPUT = Path("data/predictions")
 OUTPUT.mkdir(parents=True, exist_ok=True)
 
-tickers = ["FCEL", "APA", "NCNA", "SPCX", "NVDA", "MCHP"]
+tickers = ["FCEL", "APA", "NCNA", "SPCX", "NVDA", "MCHP", "AMD", "PLTR", "MRVL"]
 results = []
 
 for ticker in tickers:
@@ -20,7 +20,11 @@ for ticker in tickers:
     with path.open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
 
-    prices = [float(row["close"]) for row in rows]
+    try:
+        prices = [float(row["close"]) for row in rows]
+    except (ValueError, KeyError, TypeError) as exc:
+        print(f"Invalid data: {ticker}: {exc}")
+        continue
 
     if len(prices) < 61 or any(not math.isfinite(p) or p <= 0 for p in prices):
         print(f"Insufficient data: {ticker}")
@@ -74,8 +78,7 @@ for ticker in tickers:
         "method": "60d_log_return_baseline",
     })
 
-if len(results) != len(tickers):
-    raise SystemExit("Forecast inputs incomplete; existing output preserved")
+missing = [t for t in tickers if t not in {r["ticker"] for r in results}]
 
 output = {
     "generated_at_utc": datetime.now(
@@ -83,11 +86,17 @@ output = {
     ).isoformat(),
     "horizon_trading_days": 5,
     "forecasts": results,
+    "missing_tickers": missing,
+    "status": "incomplete" if missing else "ok",
 }
 
-(OUTPUT / "latest.json").write_text(
+temporary = OUTPUT / "latest.tmp"
+temporary.write_text(
     json.dumps(output, ensure_ascii=False, indent=2, allow_nan=False),
     encoding="utf-8"
 )
 
+temporary.replace(OUTPUT / "latest.json")
 print(json.dumps(output, ensure_ascii=False, indent=2, allow_nan=False))
+if missing:
+    raise SystemExit("Forecast inputs incomplete; partial output saved")
