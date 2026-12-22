@@ -1,6 +1,10 @@
 name: Intraday US stock snapshot
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/fetch_intraday.py'
+      - '.github/workflows/stocks-intraday.yml'
   schedule:
     - cron: '*/5 13-21 * * 1-5'
 permissions:
