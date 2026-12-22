@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yfinance as yf
 
-TICKERS = ["FCEL", "APA", "NCNA", "SPCX", "NVDA", "MCHP", "SPY"]
+TICKERS = ["FCEL", "APA", "NCNA", "SPCX", "NVDA", "MCHP", "SPY", "AMD", "PLTR", "MRVL"]
 OUTPUT = Path("data/stocks")
 OUTPUT.mkdir(parents=True, exist_ok=True)
 MAX_RETRIES = 10
