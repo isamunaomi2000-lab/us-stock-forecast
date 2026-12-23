@@ -1,446 +1,899 @@
 ﻿{
-  "updated_at_utc": "2026-12-22T21:21:07.937513+00:00",
-  "stocks": [
-    {
-      "ticker": "FCEL",
-      "date": "2026-12-22",
-      "close": 6.235,
-      "volume": 5740876,
-      "rows": 8684,
-      "first_date": "1992-06-25"
-    },
-    {
-      "ticker": "NCNA",
-      "date": "2026-12-22",
-      "close": 0.48,
-      "volume": 85020,
-      "rows": 2321,
-      "first_date": "2017-09-28"
-    },
-    {
-      "ticker": "SPCX",
-      "date": "2026-12-22",
-      "close": 150.09,
-      "volume": 63461060,
-      "rows": 134,
-      "first_date": "2026-06-12"
-    },
-    {
-      "ticker": "NVDA",
-      "date": "2026-12-22",
-      "close": 135.0566,
-      "volume": 158001979,
-      "rows": 7023,
-      "first_date": "1999-01-22"
-    },
-    {
-      "ticker": "AMD",
-      "date": "2026-12-22",
-      "close": 470.3999,
-      "volume": 17759138,
-      "rows": 11788,
-      "first_date": "1980-03-17"
-    },
-    {
-      "ticker": "PLTR",
-      "date": "2026-12-22",
-      "close": 204.68,
-      "volume": 12009610,
-      "rows": 1565,
-      "first_date": "2020-09-30"
-    },
-    {
-      "ticker": "MRVL",
-      "date": "2026-12-22",
-      "close": 161.53,
-      "volume": 23364898,
-      "rows": 6659,
-      "first_date": "2000-06-30"
-    }
-  ],
+  "updated_at_utc": "2026-12-23T03:39:08.171149+00:00",
+  "stocks": [],
   "status": "incomplete",
   "pending_tickers": [
+    "FCEL",
     "APA",
+    "NCNA",
+    "SPCX",
+    "NVDA",
     "MCHP",
-    "SPY"
+    "SPY",
+    "AMD",
+    "PLTR",
+    "MRVL"
   ],
   "attempts": [
     {
       "ticker": "FCEL",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:01.803311+00:00",
-      "status": "ok",
-      "completed_at_utc": "2026-12-22T20:31:02.759170+00:00"
+      "started_at_utc": "2026-12-23T02:49:00.213349+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:49:00.782943+00:00"
     },
     {
       "ticker": "APA",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:02.759250+00:00",
+      "started_at_utc": "2026-12-23T02:49:00.783019+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1984-01-16",
-      "completed_at_utc": "2026-12-22T20:31:03.212868+00:00"
+      "error": "Inconsistent OHLC at 1984-01-26",
+      "completed_at_utc": "2026-12-23T02:49:01.169498+00:00"
     },
     {
       "ticker": "NCNA",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:03.212926+00:00",
-      "status": "ok",
-      "completed_at_utc": "2026-12-22T20:31:03.469421+00:00"
+      "started_at_utc": "2026-12-23T02:49:01.169572+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:49:01.337770+00:00"
     },
     {
       "ticker": "SPCX",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:03.469472+00:00",
-      "status": "ok",
-      "completed_at_utc": "2026-12-22T20:31:03.564010+00:00"
+      "started_at_utc": "2026-12-23T02:49:01.337822+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:49:01.423835+00:00"
     },
     {
       "ticker": "NVDA",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:03.564054+00:00",
-      "status": "ok",
-      "completed_at_utc": "2026-12-22T20:31:04.245264+00:00"
+      "started_at_utc": "2026-12-23T02:49:01.423875+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:49:01.835407+00:00"
     },
     {
       "ticker": "MCHP",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:04.245332+00:00",
+      "started_at_utc": "2026-12-23T02:49:01.835468+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-02",
-      "completed_at_utc": "2026-12-22T20:31:04.532427+00:00"
+      "error": "Inconsistent OHLC at 1993-04-27",
+      "completed_at_utc": "2026-12-23T02:49:02.096616+00:00"
     },
     {
       "ticker": "SPY",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:04.532481+00:00",
+      "started_at_utc": "2026-12-23T02:49:02.096670+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1993-03-02",
-      "completed_at_utc": "2026-12-22T20:31:04.839530+00:00"
+      "error": "Inconsistent OHLC at 1993-03-04",
+      "completed_at_utc": "2026-12-23T02:49:02.387893+00:00"
     },
     {
       "ticker": "AMD",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:04.839586+00:00",
-      "status": "ok",
-      "completed_at_utc": "2026-12-22T20:31:05.763473+00:00"
+      "started_at_utc": "2026-12-23T02:49:02.387936+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:49:02.970319+00:00"
     },
     {
       "ticker": "PLTR",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:05.763535+00:00",
-      "status": "ok",
-      "completed_at_utc": "2026-12-22T20:31:05.975716+00:00"
+      "started_at_utc": "2026-12-23T02:49:02.970377+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:49:03.128162+00:00"
     },
     {
       "ticker": "MRVL",
       "retry": 0,
-      "started_at_utc": "2026-12-22T20:31:05.975764+00:00",
+      "started_at_utc": "2026-12-23T02:49:03.128207+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 2007-08-03",
-      "completed_at_utc": "2026-12-22T20:31:06.333103+00:00"
+      "error": "Inconsistent OHLC at 2000-10-06",
+      "completed_at_utc": "2026-12-23T02:49:03.325403+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 1,
+      "started_at_utc": "2026-12-23T02:54:00.782752+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:54:01.183461+00:00"
     },
     {
       "ticker": "APA",
       "retry": 1,
-      "started_at_utc": "2026-12-22T20:36:03.212946+00:00",
+      "started_at_utc": "2026-12-23T02:54:01.183584+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1984-01-19",
-      "completed_at_utc": "2026-12-22T20:36:03.619503+00:00"
+      "completed_at_utc": "2026-12-23T02:54:01.511780+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 1,
+      "started_at_utc": "2026-12-23T02:54:01.511905+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:54:01.651870+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 1,
+      "started_at_utc": "2026-12-23T02:54:01.651986+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:54:01.698360+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 1,
+      "started_at_utc": "2026-12-23T02:54:01.835262+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:54:02.197120+00:00"
     },
     {
       "ticker": "MCHP",
       "retry": 1,
-      "started_at_utc": "2026-12-22T20:36:04.532521+00:00",
+      "started_at_utc": "2026-12-23T02:54:02.197246+00:00",
       "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-02",
-      "completed_at_utc": "2026-12-22T20:36:04.771707+00:00"
+      "error": "Inconsistent OHLC at 1993-07-28",
+      "completed_at_utc": "2026-12-23T02:54:02.393680+00:00"
     },
     {
       "ticker": "SPY",
       "retry": 1,
-      "started_at_utc": "2026-12-22T20:36:04.839598+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-12",
-      "completed_at_utc": "2026-12-22T20:36:05.088370+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 1,
-      "started_at_utc": "2026-12-22T20:36:06.333131+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 2010-09-02",
-      "completed_at_utc": "2026-12-22T20:36:06.652428+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 2,
-      "started_at_utc": "2026-12-22T20:41:03.619585+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1981-12-17",
-      "completed_at_utc": "2026-12-22T20:41:04.025443+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 2,
-      "started_at_utc": "2026-12-22T20:41:04.771817+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-12",
-      "completed_at_utc": "2026-12-22T20:41:05.071016+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 2,
-      "started_at_utc": "2026-12-22T20:41:05.088430+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-03-15",
-      "completed_at_utc": "2026-12-22T20:41:05.344219+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 2,
-      "started_at_utc": "2026-12-22T20:41:06.652502+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 2003-09-25",
-      "completed_at_utc": "2026-12-22T20:41:06.910306+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 3,
-      "started_at_utc": "2026-12-22T20:46:04.025536+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-01-26",
-      "completed_at_utc": "2026-12-22T20:46:04.513054+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 3,
-      "started_at_utc": "2026-12-22T20:46:05.071129+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-02",
-      "completed_at_utc": "2026-12-22T20:46:05.290375+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 3,
-      "started_at_utc": "2026-12-22T20:46:05.344285+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-01",
-      "completed_at_utc": "2026-12-22T20:46:05.583097+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 3,
-      "started_at_utc": "2026-12-22T20:46:06.910405+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 2002-08-20",
-      "completed_at_utc": "2026-12-22T20:46:07.142883+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 4,
-      "started_at_utc": "2026-12-22T20:51:04.513120+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-01-04",
-      "completed_at_utc": "2026-12-22T20:51:04.929312+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 4,
-      "started_at_utc": "2026-12-22T20:51:05.290478+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-27",
-      "completed_at_utc": "2026-12-22T20:51:05.531756+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 4,
-      "started_at_utc": "2026-12-22T20:51:05.583171+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-12",
-      "completed_at_utc": "2026-12-22T20:51:05.848399+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 4,
-      "started_at_utc": "2026-12-22T20:51:07.142944+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 2003-09-25",
-      "completed_at_utc": "2026-12-22T20:51:07.388404+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 5,
-      "started_at_utc": "2026-12-22T20:56:04.929401+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-02-28",
-      "completed_at_utc": "2026-12-22T20:56:05.326007+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 5,
-      "started_at_utc": "2026-12-22T20:56:05.531843+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-05-04",
-      "completed_at_utc": "2026-12-22T20:56:05.778460+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 5,
-      "started_at_utc": "2026-12-22T20:56:05.848458+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-03-08",
-      "completed_at_utc": "2026-12-22T20:56:06.077181+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 5,
-      "started_at_utc": "2026-12-22T20:56:07.388505+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 2009-12-09",
-      "completed_at_utc": "2026-12-22T20:56:07.678557+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 6,
-      "started_at_utc": "2026-12-22T21:01:05.326104+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-02-15",
-      "completed_at_utc": "2026-12-22T21:01:05.734112+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 6,
-      "started_at_utc": "2026-12-22T21:01:05.778519+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-06",
-      "completed_at_utc": "2026-12-22T21:01:06.031084+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 6,
-      "started_at_utc": "2026-12-22T21:01:06.077253+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-19",
-      "completed_at_utc": "2026-12-22T21:01:06.318340+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 6,
-      "started_at_utc": "2026-12-22T21:01:07.678642+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 2002-05-09",
-      "completed_at_utc": "2026-12-22T21:01:07.879117+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 7,
-      "started_at_utc": "2026-12-22T21:06:05.734231+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-01-04",
-      "completed_at_utc": "2026-12-22T21:06:06.143287+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 7,
-      "started_at_utc": "2026-12-22T21:06:06.143413+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-12",
-      "completed_at_utc": "2026-12-22T21:06:06.406340+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 7,
-      "started_at_utc": "2026-12-22T21:06:06.406466+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-01",
-      "completed_at_utc": "2026-12-22T21:06:06.651746+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 7,
-      "started_at_utc": "2026-12-22T21:06:07.879206+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 2007-10-17",
-      "completed_at_utc": "2026-12-22T21:06:08.192208+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 8,
-      "started_at_utc": "2026-12-22T21:11:06.143379+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-08-21",
-      "completed_at_utc": "2026-12-22T21:11:06.538388+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 8,
-      "started_at_utc": "2026-12-22T21:11:06.538533+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-07",
-      "completed_at_utc": "2026-12-22T21:11:06.795386+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 8,
-      "started_at_utc": "2026-12-22T21:11:06.795511+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-02-01",
-      "completed_at_utc": "2026-12-22T21:11:07.026504+00:00"
-    },
-    {
-      "ticker": "MRVL",
-      "retry": 8,
-      "started_at_utc": "2026-12-22T21:11:08.192275+00:00",
-      "status": "ok",
-      "completed_at_utc": "2026-12-22T21:11:08.751412+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 9,
-      "started_at_utc": "2026-12-22T21:16:06.538426+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1984-02-21",
-      "completed_at_utc": "2026-12-22T21:16:06.984111+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 9,
-      "started_at_utc": "2026-12-22T21:16:06.984238+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-02",
-      "completed_at_utc": "2026-12-22T21:16:07.215081+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 9,
-      "started_at_utc": "2026-12-22T21:16:07.215202+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-03-30",
-      "completed_at_utc": "2026-12-22T21:16:07.437770+00:00"
-    },
-    {
-      "ticker": "APA",
-      "retry": 10,
-      "started_at_utc": "2026-12-22T21:21:06.984174+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1983-12-30",
-      "completed_at_utc": "2026-12-22T21:21:07.428286+00:00"
-    },
-    {
-      "ticker": "MCHP",
-      "retry": 10,
-      "started_at_utc": "2026-12-22T21:21:07.428417+00:00",
-      "status": "error",
-      "error": "Inconsistent OHLC at 1993-04-07",
-      "completed_at_utc": "2026-12-22T21:21:07.689891+00:00"
-    },
-    {
-      "ticker": "SPY",
-      "retry": 10,
-      "started_at_utc": "2026-12-22T21:21:07.690007+00:00",
+      "started_at_utc": "2026-12-23T02:54:02.393798+00:00",
       "status": "error",
       "error": "Inconsistent OHLC at 1993-03-04",
-      "completed_at_utc": "2026-12-22T21:21:07.937455+00:00"
+      "completed_at_utc": "2026-12-23T02:54:02.594187+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 1,
+      "started_at_utc": "2026-12-23T02:54:02.970150+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:54:03.473317+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 1,
+      "started_at_utc": "2026-12-23T02:54:03.473448+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:54:03.599419+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 1,
+      "started_at_utc": "2026-12-23T02:54:03.599554+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:54:03.953356+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:01.183306+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:59:01.588910+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:01.589042+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-04-11",
+      "completed_at_utc": "2026-12-23T02:59:01.918310+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:01.918422+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:59:02.052776+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:02.052874+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:59:02.099616+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:02.196974+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:59:02.571674+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:02.571796+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-07",
+      "completed_at_utc": "2026-12-23T02:59:02.759299+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:02.759412+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-19",
+      "completed_at_utc": "2026-12-23T02:59:02.958077+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:03.473085+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:59:03.962798+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:03.962920+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T02:59:04.062670+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 2,
+      "started_at_utc": "2026-12-23T02:59:04.062768+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2002-05-09",
+      "completed_at_utc": "2026-12-23T02:59:04.229046+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:01.588765+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:04:01.998008+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:01.998141+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-01-27",
+      "completed_at_utc": "2026-12-23T03:04:02.289120+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:02.289238+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:04:02.430423+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:02.430532+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:04:02.477835+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:02.571528+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:04:02.964953+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:02.965080+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-27",
+      "completed_at_utc": "2026-12-23T03:04:03.159692+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:03.159805+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-19",
+      "completed_at_utc": "2026-12-23T03:04:03.361516+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:03.962649+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:04:04.443068+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:04.443192+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:04:04.556381+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 3,
+      "started_at_utc": "2026-12-23T03:04:04.556486+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2000-10-06",
+      "completed_at_utc": "2026-12-23T03:04:04.729551+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:01.997910+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:09:02.411127+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:02.411256+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-02-17",
+      "completed_at_utc": "2026-12-23T03:09:02.709992+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:02.710119+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:09:02.840459+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:02.840574+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:09:02.891754+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:02.964828+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:09:03.361107+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:03.361239+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-27",
+      "completed_at_utc": "2026-12-23T03:09:03.549621+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:03.549741+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-12",
+      "completed_at_utc": "2026-12-23T03:09:03.739676+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:04.442894+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:09:04.927878+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:04.928015+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:09:05.028080+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 4,
+      "started_at_utc": "2026-12-23T03:09:05.028205+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:09:05.359848+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:02.410961+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:14:02.836409+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:02.836565+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-02-17",
+      "completed_at_utc": "2026-12-23T03:14:03.145513+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:03.145671+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:14:03.291774+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:03.291904+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:14:03.338998+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:03.360930+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:14:03.719307+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:03.719457+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-30",
+      "completed_at_utc": "2026-12-23T03:14:03.939430+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:03.939557+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-12",
+      "completed_at_utc": "2026-12-23T03:14:04.148201+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:04.927648+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:14:05.405879+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:05.406021+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:14:05.511277+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 5,
+      "started_at_utc": "2026-12-23T03:14:05.511402+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2000-10-06",
+      "completed_at_utc": "2026-12-23T03:14:05.690948+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:02.836042+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:19:03.240927+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:03.241065+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-02-01",
+      "completed_at_utc": "2026-12-23T03:19:03.551609+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:03.551741+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:19:03.687736+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:03.687865+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:19:03.736390+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:03.736505+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:19:04.101518+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:04.101671+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-06-17",
+      "completed_at_utc": "2026-12-23T03:19:04.291423+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:04.291555+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-03-15",
+      "completed_at_utc": "2026-12-23T03:19:04.520704+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:05.405593+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:19:05.887793+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:05.887932+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:19:06.003864+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 6,
+      "started_at_utc": "2026-12-23T03:19:06.003988+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2007-10-17",
+      "completed_at_utc": "2026-12-23T03:19:06.204446+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:03.240711+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:24:03.646971+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:03.647100+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1983-12-30",
+      "completed_at_utc": "2026-12-23T03:24:03.971409+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:03.971526+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:24:04.098288+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:04.098413+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:24:04.148323+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:04.148433+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:24:04.510234+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:04.510372+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-27",
+      "completed_at_utc": "2026-12-23T03:24:04.710329+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:04.710451+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-03-31",
+      "completed_at_utc": "2026-12-23T03:24:04.921416+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:05.887576+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:24:06.365341+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:06.365481+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:24:06.468002+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 7,
+      "started_at_utc": "2026-12-23T03:24:06.468120+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:24:06.810530+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:03.646608+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:29:04.055976+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:04.056107+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-01-16",
+      "completed_at_utc": "2026-12-23T03:29:04.371860+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:04.371981+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:29:04.515514+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:04.515644+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:29:04.562839+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:04.562943+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:29:04.928460+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:04.928570+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-12",
+      "completed_at_utc": "2026-12-23T03:29:05.118359+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:05.118472+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-03-04",
+      "completed_at_utc": "2026-12-23T03:29:05.317665+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:06.365114+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:29:06.869584+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:06.869717+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:29:06.979354+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 8,
+      "started_at_utc": "2026-12-23T03:29:06.979491+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2007-10-17",
+      "completed_at_utc": "2026-12-23T03:29:07.184955+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:04.055618+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:34:04.452240+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:04.452370+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-01-19",
+      "completed_at_utc": "2026-12-23T03:34:04.749729+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:04.749864+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:34:04.905510+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:04.905646+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:34:04.956039+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:04.956150+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:34:05.317678+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:05.317817+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-02",
+      "completed_at_utc": "2026-12-23T03:34:05.514377+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:05.514491+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-02-01",
+      "completed_at_utc": "2026-12-23T03:34:05.708418+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:06.869264+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:34:07.352622+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:07.352759+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:34:07.461270+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 9,
+      "started_at_utc": "2026-12-23T03:34:07.461388+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2012-09-25",
+      "completed_at_utc": "2026-12-23T03:34:07.723223+00:00"
+    },
+    {
+      "ticker": "FCEL",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:04.452070+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:39:04.882114+00:00"
+    },
+    {
+      "ticker": "APA",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:04.882255+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1984-01-24",
+      "completed_at_utc": "2026-12-23T03:39:05.193283+00:00"
+    },
+    {
+      "ticker": "NCNA",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:05.193416+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:39:05.348421+00:00"
+    },
+    {
+      "ticker": "SPCX",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:05.348558+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:39:05.431712+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:05.431825+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:39:05.804297+00:00"
+    },
+    {
+      "ticker": "MCHP",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:05.804421+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-04-30",
+      "completed_at_utc": "2026-12-23T03:39:05.999526+00:00"
+    },
+    {
+      "ticker": "SPY",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:05.999666+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 1993-03-02",
+      "completed_at_utc": "2026-12-23T03:39:06.195064+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:07.352325+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:39:07.834778+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:07.834906+00:00",
+      "status": "error",
+      "error": "Invalid OHLC at 2026-12-22",
+      "completed_at_utc": "2026-12-23T03:39:07.939204+00:00"
+    },
+    {
+      "ticker": "MRVL",
+      "retry": 10,
+      "started_at_utc": "2026-12-23T03:39:07.939327+00:00",
+      "status": "error",
+      "error": "Inconsistent OHLC at 2007-10-17",
+      "completed_at_utc": "2026-12-23T03:39:08.171090+00:00"
     }
   ],
   "stop_reason": null
