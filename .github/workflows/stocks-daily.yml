@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/workflows/stocks-daily.yml'
       - 'scripts/predict_stocks.py'
+      - 'scripts/predict_v6_latest.py'
+      - 'scripts/simulate_trading_v6.py'
       - 'scripts/fetch_stocks.py'
   schedule:
     - cron: '30 22 * * 1-5'
