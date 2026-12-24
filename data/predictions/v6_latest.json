@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-24T14:53:05.938144+00:00",
+  "method": "experimental_v6_filtered",
+  "signals": [
+    {
+      "ticker": "FCEL",
+      "buy_signal": false,
+      "as_of_date": "2026-12-24",
+      "status": "ok"
+    },
+    {
+      "ticker": "APA",
+      "buy_signal": false,
+      "as_of_date": "2026-12-24",
+      "status": "ok"
+    },
+    {
+      "ticker": "NCNA",
+      "buy_signal": false,
+      "as_of_date": "2026-12-23",
+      "status": "ok"
+    },
+    {
+      "ticker": "SPCX",
+      "buy_signal": null,
+      "as_of_date": "2026-12-24",
+      "status": "insufficient_history"
+    },
+    {
+      "ticker": "NVDA",
+      "buy_signal": false,
+      "as_of_date": "2026-12-24",
+      "status": "ok"
+    },
+    {
+      "ticker": "MCHP",
+      "buy_signal": false,
+      "as_of_date": "2026-12-24",
+      "status": "ok"
+    }
+  ]
+}
