@@ -45,6 +45,10 @@ jobs:
         if: ${{ !cancelled() }}
         run: python scripts/predict_stocks.py
 
+      - name: Generate V6 entry signals
+        if: ${{ !cancelled() }}
+        run: python scripts/predict_v6_latest.py
+
       - name: Commit stock data
         if: ${{ !cancelled() }}
         run: |
