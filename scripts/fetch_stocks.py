@@ -55,8 +55,9 @@ def collect(ticker):
         if not math.isfinite(volume) or volume < 0 or not volume.is_integer():
             raise ValueError(f"Invalid volume at {date.date()}")
         opening, high, low, close = prices
-        if low > min(opening, close) or high < max(opening, close):
+        if low > min(opening, close) and not math.isclose(low, min(opening, close), rel_tol=1e-6) or high < max(opening, close) and not math.isclose(high, max(opening, close), rel_tol=1e-6):
             raise ValueError(f"Inconsistent OHLC at {date.date()}")
+        prices = [opening, max(high, opening, close), min(low, opening, close), close]
         writer.writerow([date.strftime("%Y-%m-%d"), *[round(p, 4) for p in prices], int(volume)])
     content = buffer.getvalue()
     reread = list(csv.DictReader(io.StringIO(content)))
