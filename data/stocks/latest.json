@@ -1,83 +1,83 @@
 ﻿{
-  "updated_at_utc": "2026-12-24T14:53:05.546088+00:00",
+  "updated_at_utc": "2026-12-24T14:55:09.230702+00:00",
   "stocks": [
     {
       "ticker": "FCEL",
       "date": "2026-12-24",
       "close": 6.175,
-      "volume": 708851,
+      "volume": 726826,
       "rows": 8686,
       "first_date": "1992-06-25"
     },
     {
       "ticker": "APA",
       "date": "2026-12-24",
-      "close": 41.91,
-      "volume": 163068,
+      "close": 41.93,
+      "volume": 171171,
       "rows": 12002,
       "first_date": "1979-05-15"
     },
     {
       "ticker": "NCNA",
-      "date": "2026-12-23",
-      "close": 0.45,
-      "volume": 68600,
-      "rows": 2322,
+      "date": "2026-12-24",
+      "close": 0.4424,
+      "volume": 9166,
+      "rows": 2323,
       "first_date": "2017-09-28"
     },
     {
       "ticker": "SPCX",
       "date": "2026-12-24",
-      "close": 156.18,
-      "volume": 11707450,
+      "close": 156.45,
+      "volume": 12554812,
       "rows": 136,
       "first_date": "2026-06-12"
     },
     {
       "ticker": "NVDA",
       "date": "2026-12-24",
-      "close": 143.09,
-      "volume": 29882107,
+      "close": 142.79,
+      "volume": 31180004,
       "rows": 7025,
       "first_date": "1999-01-22"
     },
     {
       "ticker": "MCHP",
       "date": "2026-12-24",
-      "close": 67.06,
-      "volume": 311159,
+      "close": 67.05,
+      "volume": 330384,
       "rows": 8501,
       "first_date": "1993-03-19"
     },
     {
       "ticker": "SPY",
       "date": "2026-12-24",
-      "close": 738.7,
-      "volume": 4364368,
+      "close": 738.725,
+      "volume": 4505803,
       "rows": 8535,
       "first_date": "1993-01-29"
     },
     {
       "ticker": "AMD",
       "date": "2026-12-24",
-      "close": 490.2,
-      "volume": 1821348,
+      "close": 490.65,
+      "volume": 1993243,
       "rows": 11790,
       "first_date": "1980-03-17"
     },
     {
       "ticker": "PLTR",
       "date": "2026-12-24",
-      "close": 209.47,
-      "volume": 1448459,
+      "close": 209.2062,
+      "volume": 1494686,
       "rows": 1567,
       "first_date": "2020-09-30"
     },
     {
       "ticker": "MRVL",
       "date": "2026-12-24",
-      "close": 163.4299,
-      "volume": 1381746,
+      "close": 163.1256,
+      "volume": 1435174,
       "rows": 6661,
       "first_date": "2000-06-30"
     }
@@ -88,72 +88,72 @@
     {
       "ticker": "FCEL",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:52:59.830035+00:00",
+      "started_at_utc": "2026-12-24T14:55:02.605492+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:00.693175+00:00"
+      "completed_at_utc": "2026-12-24T14:55:03.519536+00:00"
     },
     {
       "ticker": "APA",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:00.693267+00:00",
+      "started_at_utc": "2026-12-24T14:55:03.519616+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:01.642932+00:00"
+      "completed_at_utc": "2026-12-24T14:55:04.622220+00:00"
     },
     {
       "ticker": "NCNA",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:01.643031+00:00",
+      "started_at_utc": "2026-12-24T14:55:04.622300+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:01.957031+00:00"
+      "completed_at_utc": "2026-12-24T14:55:04.933392+00:00"
     },
     {
       "ticker": "SPCX",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:01.957093+00:00",
+      "started_at_utc": "2026-12-24T14:55:04.933448+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:02.114850+00:00"
+      "completed_at_utc": "2026-12-24T14:55:05.130172+00:00"
     },
     {
       "ticker": "NVDA",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:02.114919+00:00",
+      "started_at_utc": "2026-12-24T14:55:05.130219+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:02.699266+00:00"
+      "completed_at_utc": "2026-12-24T14:55:05.795899+00:00"
     },
     {
       "ticker": "MCHP",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:02.699332+00:00",
+      "started_at_utc": "2026-12-24T14:55:05.795954+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:03.370245+00:00"
+      "completed_at_utc": "2026-12-24T14:55:06.637809+00:00"
     },
     {
       "ticker": "SPY",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:03.370312+00:00",
+      "started_at_utc": "2026-12-24T14:55:06.637874+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:04.046562+00:00"
+      "completed_at_utc": "2026-12-24T14:55:07.454954+00:00"
     },
     {
       "ticker": "AMD",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:04.046646+00:00",
+      "started_at_utc": "2026-12-24T14:55:07.455035+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:04.744808+00:00"
+      "completed_at_utc": "2026-12-24T14:55:08.388876+00:00"
     },
     {
       "ticker": "PLTR",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:04.744901+00:00",
+      "started_at_utc": "2026-12-24T14:55:08.388951+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:04.949728+00:00"
+      "completed_at_utc": "2026-12-24T14:55:08.590822+00:00"
     },
     {
       "ticker": "MRVL",
       "retry": 0,
-      "started_at_utc": "2026-12-24T14:53:04.949777+00:00",
+      "started_at_utc": "2026-12-24T14:55:08.590866+00:00",
       "status": "ok",
-      "completed_at_utc": "2026-12-24T14:53:05.546011+00:00"
+      "completed_at_utc": "2026-12-24T14:55:09.230629+00:00"
     }
   ],
   "stop_reason": null
