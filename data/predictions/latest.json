@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-23T03:39:08.368654+00:00",
+  "generated_at_utc": "2026-12-24T03:43:31.057313+00:00",
   "horizon_trading_days": 5,
   "forecasts": [
     {
       "ticker": "FCEL",
-      "as_of_date": "2026-12-22",
-      "close": 6.235,
-      "forecast_5d": 5.7599,
-      "range_low_5d": 4.3458,
-      "range_high_5d": 7.6342,
-      "probability_up_5d": 0.3217,
+      "as_of_date": "2026-12-23",
+      "close": 6.16,
+      "forecast_5d": 5.6631,
+      "range_low_5d": 4.2812,
+      "range_high_5d": 7.4911,
+      "probability_up_5d": 0.3105,
       "method": "60d_log_return_baseline"
     },
     {
@@ -34,22 +34,22 @@
     },
     {
       "ticker": "NVDA",
-      "as_of_date": "2026-12-22",
-      "close": 135.0566,
-      "forecast_5d": 129.2664,
-      "range_low_5d": 106.5294,
-      "range_high_5d": 156.8564,
-      "probability_up_5d": 0.3547,
+      "as_of_date": "2026-12-23",
+      "close": 140.81,
+      "forecast_5d": 135.3241,
+      "range_low_5d": 111.3486,
+      "range_high_5d": 164.4619,
+      "probability_up_5d": 0.3687,
       "method": "60d_log_return_baseline"
     },
     {
       "ticker": "AMD",
-      "as_of_date": "2026-12-22",
-      "close": 470.3999,
-      "forecast_5d": 460.4565,
-      "range_low_5d": 366.8702,
-      "range_high_5d": 577.916,
-      "probability_up_5d": 0.4385,
+      "as_of_date": "2026-12-23",
+      "close": 487.62,
+      "forecast_5d": 478.7645,
+      "range_low_5d": 381.5594,
+      "range_high_5d": 600.7334,
+      "probability_up_5d": 0.4472,
       "method": "60d_log_return_baseline"
     },
     {
@@ -64,12 +64,12 @@
     },
     {
       "ticker": "MRVL",
-      "as_of_date": "2026-12-22",
-      "close": 161.53,
-      "forecast_5d": 155.661,
-      "range_low_5d": 122.9023,
-      "range_high_5d": 197.1513,
-      "probability_up_5d": 0.3983,
+      "as_of_date": "2026-12-23",
+      "close": 164.58,
+      "forecast_5d": 158.2643,
+      "range_low_5d": 125.0765,
+      "range_high_5d": 200.2582,
+      "probability_up_5d": 0.3922,
       "method": "60d_log_return_baseline"
     }
   ],
