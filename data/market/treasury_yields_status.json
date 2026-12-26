@@ -3,12 +3,12 @@
   "attempts": [
     {
       "retry": 0,
-      "started_at_utc": "2026-12-25T02:43:47.304975+00:00",
+      "started_at_utc": "2026-12-26T02:33:59.821439+00:00",
       "status": "ok",
       "observation_date": "2026-12-24",
-      "completed_at_utc": "2026-12-25T02:43:47.485969+00:00"
+      "completed_at_utc": "2026-12-26T02:34:00.048962+00:00"
     }
   ],
   "stop_reason": null,
-  "collector_run_id": "51711441106"
+  "collector_run_id": "51884609234"
 }
