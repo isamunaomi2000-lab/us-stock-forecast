@@ -1,59 +1,59 @@
 {
-  "generated_at_utc": "2026-12-29T04:22:55.116855+00:00",
+  "generated_at_utc": "2026-12-30T02:56:31.994938+00:00",
   "method": "experimental_v6_filtered",
   "signals": [
     {
       "ticker": "FCEL",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     },
     {
       "ticker": "APA",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     },
     {
       "ticker": "NCNA",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     },
     {
       "ticker": "SPCX",
       "buy_signal": null,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "insufficient_history"
     },
     {
       "ticker": "NVDA",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     },
     {
       "ticker": "MCHP",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     },
     {
       "ticker": "AMD",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     },
     {
       "ticker": "PLTR",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     },
     {
       "ticker": "MRVL",
       "buy_signal": false,
-      "as_of_date": "2026-12-28",
+      "as_of_date": "2026-12-29",
       "status": "ok"
     }
   ]
