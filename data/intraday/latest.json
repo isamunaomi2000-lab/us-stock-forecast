@@ -1,101 +1,101 @@
 {
   "fallback_daily": {},
-  "collected_at_utc": "2026-12-31T20:17:48.683554+00:00",
+  "collected_at_utc": "2027-01-01T01:26:26.801596+00:00",
   "stocks": {
     "FCEL": {
-      "price": 5.545000076293945,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 23586,
-      "session_volume": 4419726,
-      "age_seconds": 166,
+      "price": 5.514999866485596,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 265603,
+      "session_volume": 5389626,
+      "age_seconds": 16284,
       "source": "Yahoo Finance via yfinance"
     },
     "APA": {
-      "price": 42.755401611328125,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 13829,
-      "session_volume": 1717165,
-      "age_seconds": 166,
+      "price": 42.630001068115234,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 220283,
+      "session_volume": 2505156,
+      "age_seconds": 16284,
       "source": "Yahoo Finance via yfinance"
     },
     "NCNA": {
-      "price": 0.4052000045776367,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 0,
-      "session_volume": 46612,
-      "age_seconds": 166,
+      "price": 0.4185999929904938,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 488,
+      "session_volume": 48622,
+      "age_seconds": 16284,
       "source": "Yahoo Finance via yfinance"
     },
     "SPCX": {
-      "price": 151.9246063232422,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 274559,
-      "session_volume": 56903283,
-      "age_seconds": 166,
+      "price": 152.27000427246094,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 2051215,
+      "session_volume": 65065277,
+      "age_seconds": 16285,
       "source": "Yahoo Finance via yfinance"
     },
     "NVDA": {
-      "price": 135.01499938964844,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 902766,
-      "session_volume": 259533129,
-      "age_seconds": 166,
+      "price": 134.83999633789062,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 9143748,
+      "session_volume": 282486405,
+      "age_seconds": 16285,
       "source": "Yahoo Finance via yfinance"
     },
     "MCHP": {
-      "price": 64.84598541259766,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 48837,
-      "session_volume": 3022913,
-      "age_seconds": 167,
+      "price": 65.05999755859375,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 1122422,
+      "session_volume": 5025011,
+      "age_seconds": 16285,
       "source": "Yahoo Finance via yfinance"
     },
     "AMD": {
-      "price": 466.5,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 85757,
-      "session_volume": 9665909,
-      "age_seconds": 167,
+      "price": 466.25,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 1059486,
+      "session_volume": 12335566,
+      "age_seconds": 16285,
       "source": "Yahoo Finance via yfinance"
     },
     "PLTR": {
-      "price": 210.6300048828125,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 64733,
-      "session_volume": 10137433,
-      "age_seconds": 167,
+      "price": 210.44000244140625,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 751874,
+      "session_volume": 12122423,
+      "age_seconds": 16285,
       "source": "Yahoo Finance via yfinance"
     },
     "MRVL": {
-      "price": 155.77499389648438,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 46737,
-      "session_volume": 6736429,
-      "age_seconds": 167,
+      "price": 155.47999572753906,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 1298131,
+      "session_volume": 9224406,
+      "age_seconds": 16285,
       "source": "Yahoo Finance via yfinance"
     },
     "SPY": {
-      "price": 723.1500244140625,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 241586,
-      "session_volume": 108853597,
-      "age_seconds": 167,
+      "price": 723.0900268554688,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 6566156,
+      "session_volume": 182732674,
+      "age_seconds": 16286,
       "source": "Yahoo Finance via yfinance"
     },
     "QQQ": {
-      "price": 662.7584838867188,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 78992,
-      "session_volume": 86805428,
-      "age_seconds": 168,
+      "price": 662.469970703125,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
+      "bar_volume": 2055483,
+      "session_volume": 91765205,
+      "age_seconds": 16286,
       "source": "Yahoo Finance via yfinance"
     },
     "^SOX": {
-      "price": 9342.646484375,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
+      "price": 9343.013671875,
+      "bar_time_utc": "2026-12-31T20:55:00+00:00",
       "bar_volume": 0,
       "session_volume": 0,
-      "age_seconds": 168,
+      "age_seconds": 16286,
       "source": "Yahoo Finance via yfinance"
     },
     "^TNX": {
@@ -103,18 +103,14 @@
       "bar_time_utc": "2026-12-31T19:55:00+00:00",
       "bar_volume": 0,
       "session_volume": 0,
-      "age_seconds": 1368,
-      "source": "Yahoo Finance via yfinance"
-    },
-    "JPY=X": {
-      "price": 162.9510040283203,
-      "bar_time_utc": "2026-12-31T20:15:00+00:00",
-      "bar_volume": 0,
-      "session_volume": 0,
-      "age_seconds": 168,
+      "age_seconds": 19886,
       "source": "Yahoo Finance via yfinance"
     }
   },
-  "errors": {},
-  "missing": []
+  "errors": {
+    "JPY=X": "$JPY=X: possibly delisted; no price data found  (period=1d); alternate: No alternate symbol mapping"
+  },
+  "missing": [
+    "JPY=X"
+  ]
 }
